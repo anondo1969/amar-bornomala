@@ -137,4 +137,4 @@ Made by Mahbub Ul Alam (আনন্দ), Stockholm, for his own child first. Mo
 
 ## License
 
-No license has been chosen yet. Until one is added, all rights are reserved by the author. Bundled third-party material: glyph outlines of ং ঃ ঁ and অ from GNU FreeSerif (GPL with the font exception, used as images).
+MIT. Bundled third-party material: glyph outlines of ং ঃ ঁ and অ from GNU FreeSerif (GPL with the font exception, used as images).
