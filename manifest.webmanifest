@@ -1,0 +1,20 @@
+{
+  "name": "আমার বর্ণমালা",
+  "short_name": "বর্ণমালা",
+  "description": "ছোটদের জন্য বাংলা বর্ণ, ছড়া আর সংখ্যা শেখার ব্যক্তিগত ও অফলাইন অ্যাপ।",
+  "lang": "bn",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#E3EDE8",
+  "theme_color": "#27352F",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

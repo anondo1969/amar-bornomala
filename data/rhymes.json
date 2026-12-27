@@ -1,0 +1,805 @@
+[
+  {
+    "id": "r01",
+    "title": "খোকা ঘুমালো পাড়া জুড়ালো",
+    "author": "লোকছড়া",
+    "verses": [
+      {
+        "id": "r01-01",
+        "n": 1,
+        "numeral": "১",
+        "lines": [
+          "খোকা ঘুমালো পাড়া জুড়ালো"
+        ],
+        "image": "assets/rhymes/r01/r01-01.webp",
+        "width": 1024,
+        "height": 1536,
+        "thumb": "assets/rhymes/r01/r01-01.thumb.webp",
+        "audio": "assets/rhymes/r01/r01-01.m4a"
+      },
+      {
+        "id": "r01-02",
+        "n": 2,
+        "numeral": "২",
+        "lines": [
+          "বর্গী এলো দেশে।"
+        ],
+        "image": "assets/rhymes/r01/r01-02.webp",
+        "width": 1526,
+        "height": 836,
+        "thumb": "assets/rhymes/r01/r01-02.thumb.webp",
+        "audio": "assets/rhymes/r01/r01-02.m4a"
+      },
+      {
+        "id": "r01-03",
+        "n": 3,
+        "numeral": "৩",
+        "lines": [
+          "বুলবুলিতে ধান খেয়েছে",
+          "খাজনা দেবো কিসে?"
+        ],
+        "image": "assets/rhymes/r01/r01-03.webp",
+        "width": 1024,
+        "height": 1536,
+        "thumb": "assets/rhymes/r01/r01-03.thumb.webp",
+        "audio": "assets/rhymes/r01/r01-03.m4a"
+      },
+      {
+        "id": "r01-04",
+        "n": 4,
+        "numeral": "৪",
+        "lines": [
+          "ধান ফুরুল, পান ফুরুল",
+          "খাজনার উপায় কী?"
+        ],
+        "image": "assets/rhymes/r01/r01-04.webp",
+        "width": 1024,
+        "height": 1536,
+        "thumb": "assets/rhymes/r01/r01-04.thumb.webp",
+        "audio": "assets/rhymes/r01/r01-04.m4a"
+      },
+      {
+        "id": "r01-05",
+        "n": 5,
+        "numeral": "৫",
+        "lines": [
+          "আর কটা দিন সবুর কর",
+          "রসুন বুনেছি।"
+        ],
+        "image": "assets/rhymes/r01/r01-05.webp",
+        "width": 1024,
+        "height": 1536,
+        "thumb": "assets/rhymes/r01/r01-05.thumb.webp",
+        "audio": "assets/rhymes/r01/r01-05.m4a"
+      }
+    ]
+  },
+  {
+    "id": "r02",
+    "title": "হাট্টিমা টিম্ টিম্",
+    "author": "লোকছড়া",
+    "verses": [
+      {
+        "id": "r02-01",
+        "n": 1,
+        "numeral": "১",
+        "lines": [
+          "হাট্টিমা টিম্ টিম্"
+        ],
+        "image": "assets/rhymes/r02/r02-01.webp",
+        "width": 1536,
+        "height": 1024,
+        "thumb": "assets/rhymes/r02/r02-01.thumb.webp",
+        "audio": "assets/rhymes/r02/r02-01.m4a"
+      },
+      {
+        "id": "r02-02",
+        "n": 2,
+        "numeral": "২",
+        "lines": [
+          "তারা মাঠে পাড়ে ডিম্!"
+        ],
+        "image": "assets/rhymes/r02/r02-02.webp",
+        "width": 1536,
+        "height": 1024,
+        "thumb": "assets/rhymes/r02/r02-02.thumb.webp",
+        "audio": "assets/rhymes/r02/r02-02.m4a"
+      },
+      {
+        "id": "r02-03",
+        "n": 3,
+        "numeral": "৩",
+        "lines": [
+          "তাদের খাড়া দুটো শিং,"
+        ],
+        "image": "assets/rhymes/r02/r02-03.webp",
+        "width": 1199,
+        "height": 1312,
+        "thumb": "assets/rhymes/r02/r02-03.thumb.webp",
+        "audio": "assets/rhymes/r02/r02-03.m4a"
+      },
+      {
+        "id": "r02-04",
+        "n": 4,
+        "numeral": "৪",
+        "lines": [
+          "তারা হাট্টিমা টিম্ টিম্।"
+        ],
+        "image": "assets/rhymes/r02/r02-04.webp",
+        "width": 1536,
+        "height": 1024,
+        "thumb": "assets/rhymes/r02/r02-04.thumb.webp",
+        "audio": "assets/rhymes/r02/r02-04.m4a"
+      }
+    ]
+  },
+  {
+    "id": "r03",
+    "title": "আমাদের ছোটো নদী",
+    "author": "রবীন্দ্রনাথ ঠাকুর",
+    "verses": [
+      {
+        "id": "r03-01",
+        "n": 1,
+        "numeral": "১",
+        "lines": [
+          "আমাদের ছোটো নদী চলে বাঁকে বাঁকে",
+          "বৈশাখ মাসে তার হাঁটু জল থাকে।"
+        ],
+        "image": "assets/rhymes/r03/r03-01.webp",
+        "width": 1536,
+        "height": 1024,
+        "thumb": "assets/rhymes/r03/r03-01.thumb.webp",
+        "audio": "assets/rhymes/r03/r03-01.m4a"
+      },
+      {
+        "id": "r03-02",
+        "n": 2,
+        "numeral": "২",
+        "lines": [
+          "পার হয়ে যায় গোরু, পার হয় গাড়ি,",
+          "দুই ধার উঁচু তার, ঢালু তার পাড়ি।"
+        ],
+        "image": "assets/rhymes/r03/r03-02.webp",
+        "width": 1536,
+        "height": 1024,
+        "thumb": "assets/rhymes/r03/r03-02.thumb.webp",
+        "audio": "assets/rhymes/r03/r03-02.m4a"
+      },
+      {
+        "id": "r03-03",
+        "n": 3,
+        "numeral": "৩",
+        "lines": [
+          "চিক্ চিক্ করে বালি, কোথা নাই কাদা,",
+          "একধারে কাশবন ফুলে ফুলে সাদা।"
+        ],
+        "image": "assets/rhymes/r03/r03-03.webp",
+        "width": 1672,
+        "height": 941,
+        "thumb": "assets/rhymes/r03/r03-03.thumb.webp",
+        "audio": "assets/rhymes/r03/r03-03.m4a"
+      }
+    ]
+  },
+  {
+    "id": "r04",
+    "title": "বাবুরাম সাপুড়ে",
+    "author": "সুকুমার রায়",
+    "verses": [
+      {
+        "id": "r04-01",
+        "n": 1,
+        "numeral": "১",
+        "lines": [
+          "বাবুরাম সাপুড়ে, কোথা যাস্‌ বাপুরে?",
+          "আয় বাবা দেখে যা, দুটো সাপ রেখে যা—"
+        ],
+        "image": "assets/rhymes/r04/r04-01.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r04/r04-01.thumb.webp",
+        "audio": "assets/rhymes/r04/r04-01.m4a"
+      },
+      {
+        "id": "r04-02",
+        "n": 2,
+        "numeral": "২",
+        "lines": [
+          "যে সাপের চোখ্‌ নেই, শিং নেই, নোখ্‌ নেই,",
+          "ছোটে না কি হাঁটে না, কাউকে যে কাটে না,"
+        ],
+        "image": "assets/rhymes/r04/r04-02.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r04/r04-02.thumb.webp",
+        "audio": "assets/rhymes/r04/r04-02.m4a"
+      },
+      {
+        "id": "r04-03",
+        "n": 3,
+        "numeral": "৩",
+        "lines": [
+          "করে নাকো ফোঁস্‌ফাঁস্‌, মারে নাকো ঢুঁশ্‌ঢাঁশ,",
+          "নেই কোন উৎপাত, খায় শুধু দুধ ভাত—"
+        ],
+        "image": "assets/rhymes/r04/r04-03.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r04/r04-03.thumb.webp",
+        "audio": "assets/rhymes/r04/r04-03.m4a"
+      },
+      {
+        "id": "r04-04",
+        "n": 4,
+        "numeral": "৪",
+        "lines": [
+          "সেই সাপ জ্যান্ত গোটা দুই আন্‌ তো!",
+          "তেড়ে মেরে ডাণ্ডা ক’রে দেই ঠাণ্ডা।"
+        ],
+        "image": "assets/rhymes/r04/r04-04.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r04/r04-04.thumb.webp",
+        "audio": "assets/rhymes/r04/r04-04.m4a"
+      }
+    ]
+  },
+  {
+    "id": "r05",
+    "title": "সফদার ডাক্তার",
+    "author": "হোসনে আরা",
+    "verses": [
+      {
+        "id": "r05-01",
+        "n": 1,
+        "numeral": "১",
+        "lines": [
+          "সফদার ডাক্তার মাথাভরা টাক তার",
+          "খিদে পেলে পানি খায় চিবিয়ে,"
+        ],
+        "image": "assets/rhymes/r05/r05-01.webp",
+        "width": 1536,
+        "height": 1024,
+        "thumb": "assets/rhymes/r05/r05-01.thumb.webp",
+        "audio": "assets/rhymes/r05/r05-01.m4a"
+      },
+      {
+        "id": "r05-02",
+        "n": 2,
+        "numeral": "২",
+        "lines": [
+          "চেয়ারেতে রাতদিন বসে গোণে দুই-তিন",
+          "পড়ে বই আলোটারে নিভিয়ে।"
+        ],
+        "image": "assets/rhymes/r05/r05-02.webp",
+        "width": 1448,
+        "height": 1086,
+        "thumb": "assets/rhymes/r05/r05-02.thumb.webp",
+        "audio": "assets/rhymes/r05/r05-02.m4a"
+      },
+      {
+        "id": "r05-03",
+        "n": 3,
+        "numeral": "৩",
+        "lines": [
+          "ইয়া বড় গোঁফ তার, নাই যার জুড়িদার",
+          "শুলে তার ভুঁড়ি ঠেকে আকাশে,"
+        ],
+        "image": "assets/rhymes/r05/r05-03.webp",
+        "width": 1536,
+        "height": 1024,
+        "thumb": "assets/rhymes/r05/r05-03.thumb.webp",
+        "audio": "assets/rhymes/r05/r05-03.m4a"
+      },
+      {
+        "id": "r05-04",
+        "n": 4,
+        "numeral": "৪",
+        "lines": [
+          "নুন দিয়ে খায় পান, সারাক্ষণ গায় গান",
+          "বুদ্ধিতে অতি বড় পাকা সে।"
+        ],
+        "image": "assets/rhymes/r05/r05-04.webp",
+        "width": 1536,
+        "height": 1024,
+        "thumb": "assets/rhymes/r05/r05-04.thumb.webp",
+        "audio": "assets/rhymes/r05/r05-04.m4a"
+      }
+    ]
+  },
+  {
+    "id": "r06",
+    "title": "লিচু চোর",
+    "author": "কাজী নজরুল ইসলাম",
+    "verses": [
+      {
+        "id": "r06-01",
+        "n": 1,
+        "numeral": "১",
+        "lines": [
+          "বাবুদের তাল-পুকুরে",
+          "হাবুদের ডাল-কুকুরে",
+          "সে কি বাস করলে তাড়া,",
+          "বলি থাম একটু দাড়া।"
+        ],
+        "image": "assets/rhymes/r06/r06-01.webp",
+        "width": 1448,
+        "height": 1086,
+        "thumb": "assets/rhymes/r06/r06-01.thumb.webp",
+        "audio": "assets/rhymes/r06/r06-01.m4a"
+      },
+      {
+        "id": "r06-02",
+        "n": 2,
+        "numeral": "২",
+        "lines": [
+          "পুকুরের ঐ কাছে না",
+          "লিচুর এক গাছ আছে না",
+          "হোথা না আস্তে গিয়ে",
+          "য়্যাব্বড় কাস্তে নিয়ে"
+        ],
+        "image": "assets/rhymes/r06/r06-02.webp",
+        "width": 1448,
+        "height": 1086,
+        "thumb": "assets/rhymes/r06/r06-02.thumb.webp",
+        "audio": "assets/rhymes/r06/r06-02.m4a"
+      },
+      {
+        "id": "r06-03",
+        "n": 3,
+        "numeral": "৩",
+        "lines": [
+          "গাছে গো যেই চড়েছি",
+          "ছোট এক ডাল ধরেছি,"
+        ],
+        "image": "assets/rhymes/r06/r06-03.webp",
+        "width": 1448,
+        "height": 1086,
+        "thumb": "assets/rhymes/r06/r06-03.thumb.webp",
+        "audio": "assets/rhymes/r06/r06-03.m4a"
+      },
+      {
+        "id": "r06-04",
+        "n": 4,
+        "numeral": "৪",
+        "lines": [
+          "ও বাবা মড়াত করে",
+          "পড়েছি সরাত জোরে।",
+          "পড়বি পড় মালীর ঘাড়েই,",
+          "সে ছিল গাছের আড়েই।"
+        ],
+        "image": "assets/rhymes/r06/r06-04.webp",
+        "width": 1448,
+        "height": 1086,
+        "thumb": "assets/rhymes/r06/r06-04.thumb.webp",
+        "audio": "assets/rhymes/r06/r06-04.m4a"
+      }
+    ]
+  },
+  {
+    "id": "r07",
+    "title": "খুকি ও কাঠবেড়ালি",
+    "author": "কাজী নজরুল ইসলাম",
+    "verses": [
+      {
+        "id": "r07-01",
+        "n": 1,
+        "numeral": "১",
+        "lines": [
+          "কাঠবেড়ালি! কাঠবেড়ালি! পেয়ারা তুমি খাও?",
+          "গুড়-মুড়ি খাও? দুধ-ভাত খাও? বাতাবি-নেবু? লাউ?",
+          "বেড়াল-বাচ্চা? কুকুর-ছানা? তাও-"
+        ],
+        "image": "assets/rhymes/r07/r07-01.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r07/r07-01.thumb.webp",
+        "audio": "assets/rhymes/r07/r07-01.m4a"
+      },
+      {
+        "id": "r07-02",
+        "n": 2,
+        "numeral": "২",
+        "lines": [
+          "ডাইনি তুমি হোঁৎকা পেটুক,",
+          "খাও একা পাও যেথায় যেটুক!",
+          "বাতাবি-নেবু সকলগুলো",
+          "একলা খেলে ডুবিয়ে নুলো!"
+        ],
+        "image": "assets/rhymes/r07/r07-02.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r07/r07-02.thumb.webp",
+        "audio": "assets/rhymes/r07/r07-02.m4a"
+      },
+      {
+        "id": "r07-03",
+        "n": 3,
+        "numeral": "৩",
+        "lines": [
+          "তবে যে ভারি ল্যাজ উঁচিয়ে পুটুস পাটুস চাও?",
+          "ছোঁচা তুমি! তোমার সঙ্গে আড়ি আমার! যাও!"
+        ],
+        "image": "assets/rhymes/r07/r07-03.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r07/r07-03.thumb.webp",
+        "audio": "assets/rhymes/r07/r07-03.m4a"
+      }
+    ]
+  },
+  {
+    "id": "r08",
+    "title": "ক্রিং ক্রিং টেলিফোন",
+    "author": "কাজী আবুল কাসেম",
+    "verses": [
+      {
+        "id": "r08-01",
+        "n": 1,
+        "numeral": "১",
+        "lines": [
+          "ক্রিং ক্রিং টেলিফোন",
+          "হ্যালো হ্যালো হ্যালো",
+          "কে তুমি কাকে চাই",
+          "বলো বলো বলো?"
+        ],
+        "image": "assets/rhymes/r08/r08-01.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r08/r08-01.thumb.webp",
+        "audio": "assets/rhymes/r08/r08-01.m4a"
+      },
+      {
+        "id": "r08-02",
+        "n": 2,
+        "numeral": "২",
+        "lines": [
+          "আমি ম্যাও হুলো ক্যাট",
+          "ইঁদুরকে চাই",
+          "জরুরী আলাপ আছে",
+          "তুমি কে হে ভাই?"
+        ],
+        "image": "assets/rhymes/r08/r08-02.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r08/r08-02.thumb.webp",
+        "audio": "assets/rhymes/r08/r08-02.m4a"
+      },
+      {
+        "id": "r08-03",
+        "n": 3,
+        "numeral": "৩",
+        "lines": [
+          "আমিই ইঁদুর তবে",
+          "কথা হলো এই",
+          "আমি গেছি মার্কেটে",
+          "বাড়ীতেই নেই।"
+        ],
+        "image": "assets/rhymes/r08/r08-03.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r08/r08-03.thumb.webp",
+        "audio": "assets/rhymes/r08/r08-03.m4a"
+      },
+      {
+        "id": "r08-04",
+        "n": 4,
+        "numeral": "৪",
+        "lines": [
+          "ক্রিং ক্রিং টেলিফোন",
+          "শোনো হে ইঁদুর"
+        ],
+        "image": "assets/rhymes/r08/r08-04.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r08/r08-04.thumb.webp",
+        "audio": "assets/rhymes/r08/r08-04.m4a"
+      },
+      {
+        "id": "r08-05",
+        "n": 5,
+        "numeral": "৫",
+        "lines": [
+          "শুনবোনা শুনবোনা",
+          "দূর দূর দূর।"
+        ],
+        "image": "assets/rhymes/r08/r08-05.webp",
+        "width": 900,
+        "height": 1125,
+        "thumb": "assets/rhymes/r08/r08-05.thumb.webp",
+        "audio": "assets/rhymes/r08/r08-05.m4a"
+      }
+    ]
+  },
+  {
+    "id": "r09",
+    "title": "বোম্বাগড়ের রাজা",
+    "author": "সুকুমার রায়",
+    "verses": [
+      {
+        "id": "r09-01",
+        "n": 1,
+        "numeral": "১",
+        "lines": [
+          "কেউ কি জান সদাই কেন বোম্বাগড়ের রাজা—",
+          "ছবির ফ্রেমে বাঁধিয়ে রাখে আমসত্ত্ব ভাজা?"
+        ],
+        "image": "assets/rhymes/r09/r09-01.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r09/r09-01.thumb.webp",
+        "audio": "assets/rhymes/r09/r09-01.m4a"
+      },
+      {
+        "id": "r09-02",
+        "n": 2,
+        "numeral": "২",
+        "lines": [
+          "রানীর মাথায় অষ্টপ্রহর কেন বালিশ বাঁধা?"
+        ],
+        "image": "assets/rhymes/r09/r09-02.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r09/r09-02.thumb.webp",
+        "audio": "assets/rhymes/r09/r09-02.m4a"
+      },
+      {
+        "id": "r09-03",
+        "n": 3,
+        "numeral": "৩",
+        "lines": [
+          "পাঁউরুটিতে পেরেক ঠোকে কেন রানীর দাদা?"
+        ],
+        "image": "assets/rhymes/r09/r09-03.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r09/r09-03.thumb.webp",
+        "audio": "assets/rhymes/r09/r09-03.m4a"
+      },
+      {
+        "id": "r09-04",
+        "n": 4,
+        "numeral": "৪",
+        "lines": [
+          "কেন সেথায় সর্দি হ’লে ডিগবাজি খায় লোকে?"
+        ],
+        "image": "assets/rhymes/r09/r09-04.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r09/r09-04.thumb.webp",
+        "audio": "assets/rhymes/r09/r09-04.m4a"
+      },
+      {
+        "id": "r09-05",
+        "n": 5,
+        "numeral": "৫",
+        "lines": [
+          "জোছনা রাতে সবাই কেন আলতা মাখায় চোখে?"
+        ],
+        "image": "assets/rhymes/r09/r09-05.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r09/r09-05.thumb.webp",
+        "audio": "assets/rhymes/r09/r09-05.m4a"
+      },
+      {
+        "id": "r09-06",
+        "n": 6,
+        "numeral": "৬",
+        "lines": [
+          "ওস্তাদেরা লেপ মুড়ি দেয় কেন মাথায় ঘাড়ে?"
+        ],
+        "image": "assets/rhymes/r09/r09-06.webp",
+        "width": 1536,
+        "height": 1024,
+        "thumb": "assets/rhymes/r09/r09-06.thumb.webp",
+        "audio": "assets/rhymes/r09/r09-06.m4a"
+      },
+      {
+        "id": "r09-07",
+        "n": 7,
+        "numeral": "৭",
+        "lines": [
+          "টাকের ’পরে পণ্ডিতেরা ডাকের টিকিট মারে!"
+        ],
+        "image": "assets/rhymes/r09/r09-07.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r09/r09-07.thumb.webp",
+        "audio": "assets/rhymes/r09/r09-07.m4a"
+      },
+      {
+        "id": "r09-08",
+        "n": 8,
+        "numeral": "৮",
+        "lines": [
+          "রাত্রে কেন ট্যাঁক্‌ঘড়িটা ডুবিয়ে রাখে ঘিয়ে?"
+        ],
+        "image": "assets/rhymes/r09/r09-08.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r09/r09-08.thumb.webp",
+        "audio": "assets/rhymes/r09/r09-08.m4a"
+      },
+      {
+        "id": "r09-09",
+        "n": 9,
+        "numeral": "৯",
+        "lines": [
+          "কেন রাজার বিছ্‌না পাতে শিরিষ কাগজ দিয়ে?"
+        ],
+        "image": "assets/rhymes/r09/r09-09.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r09/r09-09.thumb.webp",
+        "audio": "assets/rhymes/r09/r09-09.m4a"
+      },
+      {
+        "id": "r09-10",
+        "n": 10,
+        "numeral": "১০",
+        "lines": [
+          "সভায় কেন চেঁচায় রাজা ‘হুক্কা হুয়া’ ব’লে?"
+        ],
+        "image": "assets/rhymes/r09/r09-10.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r09/r09-10.thumb.webp",
+        "audio": "assets/rhymes/r09/r09-10.m4a"
+      },
+      {
+        "id": "r09-11",
+        "n": 11,
+        "numeral": "১১",
+        "lines": [
+          "মন্ত্রী কেন কল্‌সী বাজায় ব’সে রাজার কোলে?"
+        ],
+        "image": "assets/rhymes/r09/r09-11.webp",
+        "width": 900,
+        "height": 1125,
+        "thumb": "assets/rhymes/r09/r09-11.thumb.webp",
+        "audio": "assets/rhymes/r09/r09-11.m4a"
+      },
+      {
+        "id": "r09-12",
+        "n": 12,
+        "numeral": "১২",
+        "lines": [
+          "সিংহাসনে ঝোলায় কেন ভাঙা বোতল শিশি?"
+        ],
+        "image": "assets/rhymes/r09/r09-12.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r09/r09-12.thumb.webp",
+        "audio": "assets/rhymes/r09/r09-12.m4a"
+      },
+      {
+        "id": "r09-13",
+        "n": 13,
+        "numeral": "১৩",
+        "lines": [
+          "কুমড়ো নিয়ে ক্রিকেট খেলে কেন রাজার পিসি?"
+        ],
+        "image": "assets/rhymes/r09/r09-13.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r09/r09-13.thumb.webp",
+        "audio": "assets/rhymes/r09/r09-13.m4a"
+      },
+      {
+        "id": "r09-14",
+        "n": 14,
+        "numeral": "১৪",
+        "lines": [
+          "রাজার খুড়ো নাচেন কেন হুঁকোর মালা প’রে?"
+        ],
+        "image": "assets/rhymes/r09/r09-14.webp",
+        "width": 1122,
+        "height": 1402,
+        "thumb": "assets/rhymes/r09/r09-14.thumb.webp",
+        "audio": "assets/rhymes/r09/r09-14.m4a"
+      },
+      {
+        "id": "r09-15",
+        "n": 15,
+        "numeral": "১৫",
+        "lines": [
+          "এমন কেন ঘটছে তা কেউ বলতে পার মোরে?"
+        ],
+        "image": "assets/rhymes/r09/r09-15.webp",
+        "width": 1254,
+        "height": 1254,
+        "thumb": "assets/rhymes/r09/r09-15.thumb.webp",
+        "audio": "assets/rhymes/r09/r09-15.m4a"
+      }
+    ]
+  },
+  {
+    "id": "r10",
+    "title": "অন্য মা",
+    "author": "রবীন্দ্রনাথ ঠাকুর",
+    "verses": [
+      {
+        "id": "r10-01",
+        "n": 1,
+        "numeral": "১",
+        "lines": [
+          "আমার মা না হয়ে তুমি",
+          "আর কারো মা হলে",
+          "ভাবছ তোমায় চিনতেম না,",
+          "যেতেম না ঐ কোলে?"
+        ],
+        "image": "assets/rhymes/r10/r10-01.webp",
+        "width": 1448,
+        "height": 1086,
+        "thumb": "assets/rhymes/r10/r10-01.thumb.webp",
+        "audio": "assets/rhymes/r10/r10-01.m4a"
+      },
+      {
+        "id": "r10-02",
+        "n": 2,
+        "numeral": "২",
+        "lines": [
+          "মজা আরো হত ভারি,",
+          "দুই জায়গায় থাকত বাড়ি,",
+          "আমি থাকতেম এই গাঁয়েতে,",
+          "তুমি পারের গাঁয়ে।"
+        ],
+        "image": "assets/rhymes/r10/r10-02.webp",
+        "width": 1448,
+        "height": 1086,
+        "thumb": "assets/rhymes/r10/r10-02.thumb.webp",
+        "audio": "assets/rhymes/r10/r10-02.m4a"
+      },
+      {
+        "id": "r10-03",
+        "n": 3,
+        "numeral": "৩",
+        "lines": [
+          "এইখানেতে দিনের বেলা",
+          "যা-কিছু সব হত খেলা",
+          "দিন ফুরোলেই তোমার কাছে",
+          "পেরিয়ে যেতেম নায়ে।"
+        ],
+        "image": "assets/rhymes/r10/r10-03.webp",
+        "width": 1448,
+        "height": 1086,
+        "thumb": "assets/rhymes/r10/r10-03.thumb.webp",
+        "audio": "assets/rhymes/r10/r10-03.m4a"
+      },
+      {
+        "id": "r10-04",
+        "n": 4,
+        "numeral": "৪",
+        "lines": [
+          "হঠাৎ এসে পিছন দিকে",
+          "আমি বলতেম, ‘বল্ দেখি কে?’",
+          "তুমি ভাবতে, চেনার মতো,",
+          "চিনি নে তো তবু।"
+        ],
+        "image": "assets/rhymes/r10/r10-04.webp",
+        "width": 1448,
+        "height": 1086,
+        "thumb": "assets/rhymes/r10/r10-04.thumb.webp",
+        "audio": "assets/rhymes/r10/r10-04.m4a"
+      },
+      {
+        "id": "r10-05",
+        "n": 5,
+        "numeral": "৫",
+        "lines": [
+          "তখন কোলে ঝাঁপিয়ে পড়ে",
+          "আমি বলতেম গলা ধরে—",
+          "‘আমায় তোমার চিনতে হবেই,",
+          "আমি তোমার অবু।’"
+        ],
+        "image": "assets/rhymes/r10/r10-05.webp",
+        "width": 1448,
+        "height": 1086,
+        "thumb": "assets/rhymes/r10/r10-05.thumb.webp",
+        "audio": "assets/rhymes/r10/r10-05.m4a"
+      }
+    ]
+  }
+]

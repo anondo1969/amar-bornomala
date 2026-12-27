@@ -1,0 +1,1471 @@
+[
+  {
+    "id": "v01",
+    "part": "vowel",
+    "row": 0,
+    "group": "স্বরবর্ণ",
+    "letter": "অ",
+    "name": "স্বরে অ",
+    "audio": "assets/audio/letters/v01.m4a",
+    "words": [
+      {
+        "id": "v01-1",
+        "word": "অজগর",
+        "meaning": "python",
+        "image": "assets/img/words/v01.webp",
+        "audio": "assets/audio/words/v01.m4a",
+        "spelling": "assets/audio/spelling/v01.m4a",
+        "spellingText": "স্বরে অ, বর্গীয় জ, গ, র"
+      }
+    ]
+  },
+  {
+    "id": "v02",
+    "part": "vowel",
+    "row": 0,
+    "group": "স্বরবর্ণ",
+    "letter": "আ",
+    "name": "স্বরে আ",
+    "audio": "assets/audio/letters/v02.m4a",
+    "words": [
+      {
+        "id": "v02-1",
+        "word": "আম",
+        "meaning": "mango",
+        "image": "assets/img/words/v02.webp",
+        "audio": "assets/audio/words/v02.m4a",
+        "spelling": "assets/audio/spelling/v02.m4a",
+        "spellingText": "স্বরে আ, ম"
+      }
+    ]
+  },
+  {
+    "id": "v03",
+    "part": "vowel",
+    "row": 0,
+    "group": "স্বরবর্ণ",
+    "letter": "ই",
+    "name": "হ্রস্ব ই",
+    "audio": "assets/audio/letters/v03.m4a",
+    "words": [
+      {
+        "id": "v03-1",
+        "word": "ইঁদুর",
+        "meaning": "mouse",
+        "image": "assets/img/words/v03.webp",
+        "audio": "assets/audio/words/v03.m4a",
+        "spelling": "assets/audio/spelling/v03.m4a",
+        "spellingText": "হ্রস্ব ই, চন্দ্রবিন্দু, দ, হ্রস্ব উ-কার, র"
+      },
+      {
+        "id": "v03-2",
+        "word": "ইট",
+        "meaning": "brick",
+        "image": "assets/img/words/v03-2.webp",
+        "audio": "assets/audio/words/v03-2.m4a",
+        "spelling": "assets/audio/spelling/v03-2.m4a",
+        "spellingText": "হ্রস্ব ই, ট"
+      }
+    ]
+  },
+  {
+    "id": "v04",
+    "part": "vowel",
+    "row": 0,
+    "group": "স্বরবর্ণ",
+    "letter": "ঈ",
+    "name": "দীর্ঘ ঈ",
+    "audio": "assets/audio/letters/v04.m4a",
+    "words": [
+      {
+        "id": "v04-1",
+        "word": "ঈগল",
+        "meaning": "eagle",
+        "image": "assets/img/words/v04.webp",
+        "audio": "assets/audio/words/v04.m4a",
+        "spelling": "assets/audio/spelling/v04.m4a",
+        "spellingText": "দীর্ঘ ঈ, গ, ল"
+      }
+    ]
+  },
+  {
+    "id": "v05",
+    "part": "vowel",
+    "row": 0,
+    "group": "স্বরবর্ণ",
+    "letter": "উ",
+    "name": "হ্রস্ব উ",
+    "audio": "assets/audio/letters/v05.m4a",
+    "words": [
+      {
+        "id": "v05-1",
+        "word": "উট",
+        "meaning": "camel",
+        "image": "assets/img/words/v05.webp",
+        "audio": "assets/audio/words/v05.m4a",
+        "spelling": "assets/audio/spelling/v05.m4a",
+        "spellingText": "হ্রস্ব উ, ট"
+      }
+    ]
+  },
+  {
+    "id": "v06",
+    "part": "vowel",
+    "row": 0,
+    "group": "স্বরবর্ণ",
+    "letter": "ঊ",
+    "name": "দীর্ঘ ঊ",
+    "audio": "assets/audio/letters/v06.m4a",
+    "words": [
+      {
+        "id": "v06-1",
+        "word": "ঊষা",
+        "meaning": "dawn",
+        "image": "assets/img/words/v06.webp",
+        "audio": "assets/audio/words/v06.m4a",
+        "spelling": "assets/audio/spelling/v06.m4a",
+        "spellingText": "দীর্ঘ ঊ, মূর্ধন্য ষ, আ-কার",
+        "note": "ভোর: ছবিতে বোঝানো একটু কঠিন"
+      }
+    ]
+  },
+  {
+    "id": "v07",
+    "part": "vowel",
+    "row": 0,
+    "group": "স্বরবর্ণ",
+    "letter": "ঋ",
+    "name": "ঋ",
+    "audio": "assets/audio/letters/v07.m4a",
+    "words": [
+      {
+        "id": "v07-2",
+        "word": "ঋতু",
+        "meaning": "season",
+        "image": "assets/img/words/v07-2.webp",
+        "audio": "assets/audio/words/v07-2.m4a",
+        "spelling": "assets/audio/spelling/v07-2.m4a",
+        "spellingText": "ঋ, ত, হ্রস্ব উ-কার"
+      },
+      {
+        "id": "v07-1",
+        "word": "ঋষি",
+        "meaning": "sage",
+        "image": "assets/img/words/v07.webp",
+        "audio": "assets/audio/words/v07.m4a",
+        "spelling": "assets/audio/spelling/v07.m4a",
+        "spellingText": "ঋ, মূর্ধন্য ষ, হ্রস্ব ই-কার",
+        "note": "ধর্মীয় আবহ থাকতে পারে; চাইলে ঋতু রাখুন"
+      }
+    ]
+  },
+  {
+    "id": "v08",
+    "part": "vowel",
+    "row": 0,
+    "group": "স্বরবর্ণ",
+    "letter": "এ",
+    "name": "এ",
+    "audio": "assets/audio/letters/v08.m4a",
+    "words": [
+      {
+        "id": "v08-2",
+        "word": "এক",
+        "meaning": "one",
+        "image": "assets/img/words/v08-2.webp",
+        "audio": "assets/audio/words/v08-2.m4a",
+        "spelling": "assets/audio/spelling/v08-2.m4a",
+        "spellingText": "এ, ক",
+        "note": "সংখ্যা"
+      },
+      {
+        "id": "v08-1",
+        "word": "একতারা",
+        "meaning": "one-string lute",
+        "image": "assets/img/words/v08.webp",
+        "audio": "assets/audio/words/v08.m4a",
+        "spelling": "assets/audio/spelling/v08.m4a",
+        "spellingText": "এ, ক, ত, আ-কার, র, আ-কার"
+      }
+    ]
+  },
+  {
+    "id": "v09",
+    "part": "vowel",
+    "row": 0,
+    "group": "স্বরবর্ণ",
+    "letter": "ঐ",
+    "name": "ঐ",
+    "audio": "assets/audio/letters/v09.m4a",
+    "words": [
+      {
+        "id": "v09-2",
+        "word": "ঐ",
+        "meaning": "that one (pointing)",
+        "image": "assets/img/words/v09-2.webp",
+        "audio": "assets/audio/words/v09-2.m4a",
+        "spelling": "assets/audio/spelling/v09-2.m4a",
+        "spellingText": "ঐ",
+        "note": "দেখানোর শব্দ (বিশেষ্য নয়)"
+      },
+      {
+        "id": "v09-1",
+        "word": "ঐরাবত",
+        "meaning": "the great elephant of legend",
+        "image": "assets/img/words/v09.webp",
+        "audio": "assets/audio/words/v09.m4a",
+        "spelling": "assets/audio/spelling/v09.m4a",
+        "spellingText": "ঐ, র, আ-কার, ব, ত",
+        "note": "পৌরাণিক হাতি"
+      }
+    ]
+  },
+  {
+    "id": "v10",
+    "part": "vowel",
+    "row": 0,
+    "group": "স্বরবর্ণ",
+    "letter": "ও",
+    "name": "ও",
+    "audio": "assets/audio/letters/v10.m4a",
+    "words": [
+      {
+        "id": "v10-2",
+        "word": "ওড়না",
+        "meaning": "scarf",
+        "image": "assets/img/words/v10-2.webp",
+        "audio": "assets/audio/words/v10-2.m4a",
+        "spelling": "assets/audio/spelling/v10-2.m4a",
+        "spellingText": "ও, ড-য়ে শূন্য ড়, দন্ত্য ন, আ-কার"
+      },
+      {
+        "id": "v10-1",
+        "word": "ওল",
+        "meaning": "elephant-foot yam",
+        "image": "assets/img/words/v10.webp",
+        "audio": "assets/audio/words/v10.m4a",
+        "spelling": "assets/audio/spelling/v10.m4a",
+        "spellingText": "ও, ল"
+      }
+    ]
+  },
+  {
+    "id": "v11",
+    "part": "vowel",
+    "row": 0,
+    "group": "স্বরবর্ণ",
+    "letter": "ঔ",
+    "name": "ঔ",
+    "audio": "assets/audio/letters/v11.m4a",
+    "words": [
+      {
+        "id": "v11-1",
+        "word": "ঔষধ",
+        "meaning": "medicine",
+        "image": "assets/img/words/v11.webp",
+        "audio": "assets/audio/words/v11.m4a",
+        "spelling": "assets/audio/spelling/v11.m4a",
+        "spellingText": "ঔ, মূর্ধন্য ষ, ধ"
+      }
+    ]
+  },
+  {
+    "id": "c01",
+    "part": "consonant",
+    "row": 1,
+    "group": "ক-বর্গ",
+    "letter": "ক",
+    "name": "ক",
+    "audio": "assets/audio/letters/c01.m4a",
+    "words": [
+      {
+        "id": "c01-1",
+        "word": "কলা",
+        "meaning": "banana",
+        "image": "assets/img/words/c01.webp",
+        "audio": "assets/audio/words/c01.m4a",
+        "spelling": "assets/audio/spelling/c01.m4a",
+        "spellingText": "ক, ল, আ-কার"
+      },
+      {
+        "id": "c01-2",
+        "word": "কলম",
+        "meaning": "pen",
+        "image": "assets/img/words/c01-2.webp",
+        "audio": "assets/audio/words/c01-2.m4a",
+        "spelling": "assets/audio/spelling/c01-2.m4a",
+        "spellingText": "ক, ল, ম"
+      }
+    ]
+  },
+  {
+    "id": "c02",
+    "part": "consonant",
+    "row": 1,
+    "group": "ক-বর্গ",
+    "letter": "খ",
+    "name": "খ",
+    "audio": "assets/audio/letters/c02.m4a",
+    "words": [
+      {
+        "id": "c02-1",
+        "word": "খরগোশ",
+        "meaning": "rabbit",
+        "image": "assets/img/words/c02.webp",
+        "audio": "assets/audio/words/c02.m4a",
+        "spelling": "assets/audio/spelling/c02.m4a",
+        "spellingText": "খ, র, গ, ও-কার, তালব্য শ"
+      },
+      {
+        "id": "c02-3",
+        "word": "খাট",
+        "meaning": "bed",
+        "image": "assets/img/words/c02-3.webp",
+        "audio": "assets/audio/words/c02-3.m4a",
+        "spelling": "assets/audio/spelling/c02-3.m4a",
+        "spellingText": "খ, আ-কার, ট"
+      },
+      {
+        "id": "c02-2",
+        "word": "খই",
+        "meaning": "puffed rice",
+        "image": "assets/img/words/c02-2.webp",
+        "audio": "assets/audio/words/c02-2.m4a",
+        "spelling": "assets/audio/spelling/c02-2.m4a",
+        "spellingText": "খ, হ্রস্ব ই"
+      }
+    ]
+  },
+  {
+    "id": "c03",
+    "part": "consonant",
+    "row": 1,
+    "group": "ক-বর্গ",
+    "letter": "গ",
+    "name": "গ",
+    "audio": "assets/audio/letters/c03.m4a",
+    "words": [
+      {
+        "id": "c03-1",
+        "word": "গরু",
+        "meaning": "cow",
+        "image": "assets/img/words/c03.webp",
+        "audio": "assets/audio/words/c03.m4a",
+        "spelling": "assets/audio/spelling/c03.m4a",
+        "spellingText": "গ, র, হ্রস্ব উ-কার"
+      },
+      {
+        "id": "c03-2",
+        "word": "গাছ",
+        "meaning": "tree",
+        "image": "assets/img/words/c03-2.webp",
+        "audio": "assets/audio/words/c03-2.m4a",
+        "spelling": "assets/audio/spelling/c03-2.m4a",
+        "spellingText": "গ, আ-কার, ছ"
+      },
+      {
+        "id": "c03-3",
+        "word": "গাড়ি",
+        "meaning": "car",
+        "image": "assets/img/words/c03-3.webp",
+        "audio": "assets/audio/words/c03-3.m4a",
+        "spelling": "assets/audio/spelling/c03-3.m4a",
+        "spellingText": "গ, আ-কার, ড-য়ে শূন্য ড়, হ্রস্ব ই-কার"
+      }
+    ]
+  },
+  {
+    "id": "c04",
+    "part": "consonant",
+    "row": 1,
+    "group": "ক-বর্গ",
+    "letter": "ঘ",
+    "name": "ঘ",
+    "audio": "assets/audio/letters/c04.m4a",
+    "words": [
+      {
+        "id": "c04-3",
+        "word": "ঘোড়া",
+        "meaning": "horse",
+        "image": "assets/img/words/c04-3.webp",
+        "audio": "assets/audio/words/c04-3.m4a",
+        "spelling": "assets/audio/spelling/c04-3.m4a",
+        "spellingText": "ঘ, ও-কার, ড-য়ে শূন্য ড়, আ-কার"
+      },
+      {
+        "id": "c04-1",
+        "word": "ঘড়ি",
+        "meaning": "clock",
+        "image": "assets/img/words/c04.webp",
+        "audio": "assets/audio/words/c04.m4a",
+        "spelling": "assets/audio/spelling/c04.m4a",
+        "spellingText": "ঘ, ড-য়ে শূন্য ড়, হ্রস্ব ই-কার"
+      },
+      {
+        "id": "c04-2",
+        "word": "ঘর",
+        "meaning": "house",
+        "image": "assets/img/words/c04-2.webp",
+        "audio": "assets/audio/words/c04-2.m4a",
+        "spelling": "assets/audio/spelling/c04-2.m4a",
+        "spellingText": "ঘ, র"
+      }
+    ]
+  },
+  {
+    "id": "c05",
+    "part": "consonant",
+    "row": 1,
+    "group": "ক-বর্গ",
+    "letter": "ঙ",
+    "name": "উঙ",
+    "audio": "assets/audio/letters/c05.m4a",
+    "words": [
+      {
+        "id": "c05-1",
+        "word": "ব্যাঙ",
+        "meaning": "frog",
+        "image": "assets/img/words/c05.webp",
+        "audio": "assets/audio/words/c05.m4a",
+        "spelling": "assets/audio/spelling/c05.m4a",
+        "spellingText": "ব, য-ফলা, আ-কার, উঙ"
+      },
+      {
+        "id": "c05-2",
+        "word": "আঙুল",
+        "meaning": "finger",
+        "image": "assets/img/words/c05-2.webp",
+        "audio": "assets/audio/words/c05-2.m4a",
+        "spelling": "assets/audio/spelling/c05-2.m4a",
+        "spellingText": "স্বরে আ, উঙ, হ্রস্ব উ-কার, ল"
+      }
+    ]
+  },
+  {
+    "id": "c06",
+    "part": "consonant",
+    "row": 2,
+    "group": "চ-বর্গ",
+    "letter": "চ",
+    "name": "চ",
+    "audio": "assets/audio/letters/c06.m4a",
+    "words": [
+      {
+        "id": "c06-3",
+        "word": "চামচ",
+        "meaning": "spoon",
+        "image": "assets/img/words/c06-3.webp",
+        "audio": "assets/audio/words/c06-3.m4a",
+        "spelling": "assets/audio/spelling/c06-3.m4a",
+        "spellingText": "চ, আ-কার, ম, চ"
+      },
+      {
+        "id": "c06-1",
+        "word": "চশমা",
+        "meaning": "glasses",
+        "image": "assets/img/words/c06.webp",
+        "audio": "assets/audio/words/c06.m4a",
+        "spelling": "assets/audio/spelling/c06.m4a",
+        "spellingText": "চ, তালব্য শ, ম, আ-কার"
+      },
+      {
+        "id": "c06-2",
+        "word": "চক",
+        "meaning": "chalk",
+        "image": "assets/img/words/c06-2.webp",
+        "audio": "assets/audio/words/c06-2.m4a",
+        "spelling": "assets/audio/spelling/c06-2.m4a",
+        "spellingText": "চ, ক"
+      }
+    ]
+  },
+  {
+    "id": "c07",
+    "part": "consonant",
+    "row": 2,
+    "group": "চ-বর্গ",
+    "letter": "ছ",
+    "name": "ছ",
+    "audio": "assets/audio/letters/c07.m4a",
+    "words": [
+      {
+        "id": "c07-2",
+        "word": "ছাগল",
+        "meaning": "goat",
+        "image": "assets/img/words/c07-2.webp",
+        "audio": "assets/audio/words/c07-2.m4a",
+        "spelling": "assets/audio/spelling/c07-2.m4a",
+        "spellingText": "ছ, আ-কার, গ, ল"
+      },
+      {
+        "id": "c07-1",
+        "word": "ছাতা",
+        "meaning": "umbrella",
+        "image": "assets/img/words/c07.webp",
+        "audio": "assets/audio/words/c07.m4a",
+        "spelling": "assets/audio/spelling/c07.m4a",
+        "spellingText": "ছ, আ-কার, ত, আ-কার"
+      }
+    ]
+  },
+  {
+    "id": "c08",
+    "part": "consonant",
+    "row": 2,
+    "group": "চ-বর্গ",
+    "letter": "জ",
+    "name": "বর্গীয় জ",
+    "audio": "assets/audio/letters/c08.m4a",
+    "words": [
+      {
+        "id": "c08-1",
+        "word": "জাহাজ",
+        "meaning": "ship",
+        "image": "assets/img/words/c08.webp",
+        "audio": "assets/audio/words/c08.m4a",
+        "spelling": "assets/audio/spelling/c08.m4a",
+        "spellingText": "বর্গীয় জ, আ-কার, হ, আ-কার, বর্গীয় জ"
+      },
+      {
+        "id": "c08-2",
+        "word": "জবা",
+        "meaning": "hibiscus",
+        "image": "assets/img/words/c08-2.webp",
+        "audio": "assets/audio/words/c08-2.m4a",
+        "spelling": "assets/audio/spelling/c08-2.m4a",
+        "spellingText": "বর্গীয় জ, ব, আ-কার"
+      }
+    ]
+  },
+  {
+    "id": "c09",
+    "part": "consonant",
+    "row": 2,
+    "group": "চ-বর্গ",
+    "letter": "ঝ",
+    "name": "ঝ",
+    "audio": "assets/audio/letters/c09.m4a",
+    "words": [
+      {
+        "id": "c09-2",
+        "word": "ঝুড়ি",
+        "meaning": "basket",
+        "image": "assets/img/words/c09-2.webp",
+        "audio": "assets/audio/words/c09-2.m4a",
+        "spelling": "assets/audio/spelling/c09-2.m4a",
+        "spellingText": "ঝ, হ্রস্ব উ-কার, ড-য়ে শূন্য ড়, হ্রস্ব ই-কার"
+      },
+      {
+        "id": "c09-1",
+        "word": "ঝড়",
+        "meaning": "storm",
+        "image": "assets/img/words/c09.webp",
+        "audio": "assets/audio/words/c09.m4a",
+        "spelling": "assets/audio/spelling/c09.m4a",
+        "spellingText": "ঝ, ড-য়ে শূন্য ড়"
+      }
+    ]
+  },
+  {
+    "id": "c10",
+    "part": "consonant",
+    "row": 2,
+    "group": "চ-বর্গ",
+    "letter": "ঞ",
+    "name": "ইঞ",
+    "audio": "assets/audio/letters/c10.m4a",
+    "words": [
+      {
+        "id": "c10-2",
+        "word": "মিঞা",
+        "meaning": "man (older spelling), loving senior",
+        "image": "assets/img/words/c10-2.webp",
+        "audio": "assets/audio/words/c10-2.m4a",
+        "spelling": "assets/audio/spelling/c10-2.m4a",
+        "spellingText": "ম, হ্রস্ব ই-কার, ইঞ, আ-কার",
+        "note": "পুরনো বানান; এখনকার বানান মিয়া"
+      },
+      {
+        "id": "c10-1",
+        "word": "ইঞ্জিন",
+        "meaning": "engine",
+        "image": "assets/img/words/c10.webp",
+        "audio": "assets/audio/words/c10.m4a",
+        "spelling": "assets/audio/spelling/c10.m4a",
+        "spellingText": "হ্রস্ব ই, ইঞ, বর্গীয় জ, হ্রস্ব ই-কার, দন্ত্য ন"
+      }
+    ]
+  },
+  {
+    "id": "c11",
+    "part": "consonant",
+    "row": 3,
+    "group": "ট-বর্গ",
+    "letter": "ট",
+    "name": "ট",
+    "audio": "assets/audio/letters/c11.m4a",
+    "words": [
+      {
+        "id": "c11-1",
+        "word": "টমেটো",
+        "meaning": "tomato",
+        "image": "assets/img/words/c11.webp",
+        "audio": "assets/audio/words/c11.m4a",
+        "spelling": "assets/audio/spelling/c11.m4a",
+        "spellingText": "ট, ম, এ-কার, ট, ও-কার"
+      },
+      {
+        "id": "c11-2",
+        "word": "টব",
+        "meaning": "flower pot",
+        "image": "assets/img/words/c11-2.webp",
+        "audio": "assets/audio/words/c11-2.m4a",
+        "spelling": "assets/audio/spelling/c11-2.m4a",
+        "spellingText": "ট, ব"
+      }
+    ]
+  },
+  {
+    "id": "c12",
+    "part": "consonant",
+    "row": 3,
+    "group": "ট-বর্গ",
+    "letter": "ঠ",
+    "name": "ঠ",
+    "audio": "assets/audio/letters/c12.m4a",
+    "words": [
+      {
+        "id": "c12-1",
+        "word": "ঠোঁট",
+        "meaning": "lips",
+        "image": "assets/img/words/c12.webp",
+        "audio": "assets/audio/words/c12.m4a",
+        "spelling": "assets/audio/spelling/c12.m4a",
+        "spellingText": "ঠ, ও-কার, চন্দ্রবিন্দু, ট"
+      },
+      {
+        "id": "c12-3",
+        "word": "ঠোঙা",
+        "meaning": "paper cone (snack bag)",
+        "image": "assets/img/words/c12-3.webp",
+        "audio": "assets/audio/words/c12-3.m4a",
+        "spelling": "assets/audio/spelling/c12-3.m4a",
+        "spellingText": "ঠ, ও-কার, উঙ, আ-কার"
+      },
+      {
+        "id": "c12-2",
+        "word": "ঠেলাগাড়ি",
+        "meaning": "handcart",
+        "image": "assets/img/words/c12-2.webp",
+        "audio": "assets/audio/words/c12-2.m4a",
+        "spelling": "assets/audio/spelling/c12-2.m4a",
+        "spellingText": "ঠ, এ-কার, ল, আ-কার, গ, আ-কার, ড-য়ে শূন্য ড়, হ্রস্ব ই-কার"
+      }
+    ]
+  },
+  {
+    "id": "c13",
+    "part": "consonant",
+    "row": 3,
+    "group": "ট-বর্গ",
+    "letter": "ড",
+    "name": "ড",
+    "audio": "assets/audio/letters/c13.m4a",
+    "words": [
+      {
+        "id": "c13-1",
+        "word": "ডিম",
+        "meaning": "egg",
+        "image": "assets/img/words/c13.webp",
+        "audio": "assets/audio/words/c13.m4a",
+        "spelling": "assets/audio/spelling/c13.m4a",
+        "spellingText": "ড, হ্রস্ব ই-কার, ম"
+      },
+      {
+        "id": "c13-2",
+        "word": "ডাব",
+        "meaning": "green coconut",
+        "image": "assets/img/words/c13-2.webp",
+        "audio": "assets/audio/words/c13-2.m4a",
+        "spelling": "assets/audio/spelling/c13-2.m4a",
+        "spellingText": "ড, আ-কার, ব"
+      }
+    ]
+  },
+  {
+    "id": "c14",
+    "part": "consonant",
+    "row": 3,
+    "group": "ট-বর্গ",
+    "letter": "ঢ",
+    "name": "ঢ",
+    "audio": "assets/audio/letters/c14.m4a",
+    "words": [
+      {
+        "id": "c14-2",
+        "word": "ঢেউ",
+        "meaning": "wave",
+        "image": "assets/img/words/c14-2.webp",
+        "audio": "assets/audio/words/c14-2.m4a",
+        "spelling": "assets/audio/spelling/c14-2.m4a",
+        "spellingText": "ঢ, এ-কার, হ্রস্ব উ"
+      },
+      {
+        "id": "c14-1",
+        "word": "ঢোল",
+        "meaning": "drum",
+        "image": "assets/img/words/c14.webp",
+        "audio": "assets/audio/words/c14.m4a",
+        "spelling": "assets/audio/spelling/c14.m4a",
+        "spellingText": "ঢ, ও-কার, ল"
+      }
+    ]
+  },
+  {
+    "id": "c15",
+    "part": "consonant",
+    "row": 3,
+    "group": "ট-বর্গ",
+    "letter": "ণ",
+    "name": "মূর্ধন্য ণ",
+    "audio": "assets/audio/letters/c15.m4a",
+    "words": [
+      {
+        "id": "c15-1",
+        "word": "হরিণ",
+        "meaning": "deer",
+        "image": "assets/img/words/c15.webp",
+        "audio": "assets/audio/words/c15.m4a",
+        "spelling": "assets/audio/spelling/c15.m4a",
+        "spellingText": "হ, র, হ্রস্ব ই-কার, মূর্ধন্য ণ"
+      },
+      {
+        "id": "c15-2",
+        "word": "বাণ",
+        "meaning": "arrow",
+        "image": "assets/img/words/c15-2.webp",
+        "audio": "assets/audio/words/c15-2.m4a",
+        "spelling": "assets/audio/spelling/c15-2.m4a",
+        "spellingText": "ব, আ-কার, মূর্ধন্য ণ"
+      }
+    ]
+  },
+  {
+    "id": "c16",
+    "part": "consonant",
+    "row": 4,
+    "group": "ত-বর্গ",
+    "letter": "ত",
+    "name": "ত",
+    "audio": "assets/audio/letters/c16.m4a",
+    "words": [
+      {
+        "id": "c16-1",
+        "word": "তরমুজ",
+        "meaning": "watermelon",
+        "image": "assets/img/words/c16.webp",
+        "audio": "assets/audio/words/c16.m4a",
+        "spelling": "assets/audio/spelling/c16.m4a",
+        "spellingText": "ত, র, ম, হ্রস্ব উ-কার, বর্গীয় জ"
+      },
+      {
+        "id": "c16-2",
+        "word": "তারা",
+        "meaning": "star",
+        "image": "assets/img/words/c16-2.webp",
+        "audio": "assets/audio/words/c16-2.m4a",
+        "spelling": "assets/audio/spelling/c16-2.m4a",
+        "spellingText": "ত, আ-কার, র, আ-কার"
+      }
+    ]
+  },
+  {
+    "id": "c17",
+    "part": "consonant",
+    "row": 4,
+    "group": "ত-বর্গ",
+    "letter": "থ",
+    "name": "থ",
+    "audio": "assets/audio/letters/c17.m4a",
+    "words": [
+      {
+        "id": "c17-1",
+        "word": "থালা",
+        "meaning": "plate",
+        "image": "assets/img/words/c17.webp",
+        "audio": "assets/audio/words/c17.m4a",
+        "spelling": "assets/audio/spelling/c17.m4a",
+        "spellingText": "থ, আ-কার, ল, আ-কার"
+      },
+      {
+        "id": "c17-2",
+        "word": "থলি",
+        "meaning": "bag",
+        "image": "assets/img/words/c17-2.webp",
+        "audio": "assets/audio/words/c17-2.m4a",
+        "spelling": "assets/audio/spelling/c17-2.m4a",
+        "spellingText": "থ, ল, হ্রস্ব ই-কার"
+      }
+    ]
+  },
+  {
+    "id": "c18",
+    "part": "consonant",
+    "row": 4,
+    "group": "ত-বর্গ",
+    "letter": "দ",
+    "name": "দ",
+    "audio": "assets/audio/letters/c18.m4a",
+    "words": [
+      {
+        "id": "c18-2",
+        "word": "দরজা",
+        "meaning": "door",
+        "image": "assets/img/words/c18-2.webp",
+        "audio": "assets/audio/words/c18-2.m4a",
+        "spelling": "assets/audio/spelling/c18-2.m4a",
+        "spellingText": "দ, র, বর্গীয় জ, আ-কার"
+      },
+      {
+        "id": "c18-1",
+        "word": "দই",
+        "meaning": "yogurt",
+        "image": "assets/img/words/c18.webp",
+        "audio": "assets/audio/words/c18.m4a",
+        "spelling": "assets/audio/spelling/c18.m4a",
+        "spellingText": "দ, হ্রস্ব ই"
+      }
+    ]
+  },
+  {
+    "id": "c19",
+    "part": "consonant",
+    "row": 4,
+    "group": "ত-বর্গ",
+    "letter": "ধ",
+    "name": "ধ",
+    "audio": "assets/audio/letters/c19.m4a",
+    "words": [
+      {
+        "id": "c19-1",
+        "word": "ধান",
+        "meaning": "paddy",
+        "image": "assets/img/words/c19.webp",
+        "audio": "assets/audio/words/c19.m4a",
+        "spelling": "assets/audio/spelling/c19.m4a",
+        "spellingText": "ধ, আ-কার, দন্ত্য ন"
+      },
+      {
+        "id": "c19-2",
+        "word": "ধনুক",
+        "meaning": "bow",
+        "image": "assets/img/words/c19-2.webp",
+        "audio": "assets/audio/words/c19-2.m4a",
+        "spelling": "assets/audio/spelling/c19-2.m4a",
+        "spellingText": "ধ, দন্ত্য ন, হ্রস্ব উ-কার, ক"
+      }
+    ]
+  },
+  {
+    "id": "c20",
+    "part": "consonant",
+    "row": 4,
+    "group": "ত-বর্গ",
+    "letter": "ন",
+    "name": "দন্ত্য ন",
+    "audio": "assets/audio/letters/c20.m4a",
+    "words": [
+      {
+        "id": "c20-2",
+        "word": "নদী",
+        "meaning": "river",
+        "image": "assets/img/words/c20-2.webp",
+        "audio": "assets/audio/words/c20-2.m4a",
+        "spelling": "assets/audio/spelling/c20-2.m4a",
+        "spellingText": "দন্ত্য ন, দ, দীর্ঘ ঈ-কার"
+      },
+      {
+        "id": "c20-1",
+        "word": "নৌকা",
+        "meaning": "boat",
+        "image": "assets/img/words/c20.webp",
+        "audio": "assets/audio/words/c20.m4a",
+        "spelling": "assets/audio/spelling/c20.m4a",
+        "spellingText": "দন্ত্য ন, ঔ-কার, ক, আ-কার"
+      }
+    ]
+  },
+  {
+    "id": "c21",
+    "part": "consonant",
+    "row": 5,
+    "group": "প-বর্গ",
+    "letter": "প",
+    "name": "প",
+    "audio": "assets/audio/letters/c21.m4a",
+    "words": [
+      {
+        "id": "c21-2",
+        "word": "পাতা",
+        "meaning": "leaf",
+        "image": "assets/img/words/c21-2.webp",
+        "audio": "assets/audio/words/c21-2.m4a",
+        "spelling": "assets/audio/spelling/c21-2.m4a",
+        "spellingText": "প, আ-কার, ত, আ-কার"
+      },
+      {
+        "id": "c21-1",
+        "word": "পাখি",
+        "meaning": "bird",
+        "image": "assets/img/words/c21.webp",
+        "audio": "assets/audio/words/c21.m4a",
+        "spelling": "assets/audio/spelling/c21.m4a",
+        "spellingText": "প, আ-কার, খ, হ্রস্ব ই-কার"
+      }
+    ]
+  },
+  {
+    "id": "c22",
+    "part": "consonant",
+    "row": 5,
+    "group": "প-বর্গ",
+    "letter": "ফ",
+    "name": "ফ",
+    "audio": "assets/audio/letters/c22.m4a",
+    "words": [
+      {
+        "id": "c22-1",
+        "word": "ফুল",
+        "meaning": "flower",
+        "image": "assets/img/words/c22.webp",
+        "audio": "assets/audio/words/c22.m4a",
+        "spelling": "assets/audio/spelling/c22.m4a",
+        "spellingText": "ফ, হ্রস্ব উ-কার, ল"
+      },
+      {
+        "id": "c22-2",
+        "word": "ফল",
+        "meaning": "fruit",
+        "image": "assets/img/words/c22-2.webp",
+        "audio": "assets/audio/words/c22-2.m4a",
+        "spelling": "assets/audio/spelling/c22-2.m4a",
+        "spellingText": "ফ, ল"
+      }
+    ]
+  },
+  {
+    "id": "c23",
+    "part": "consonant",
+    "row": 5,
+    "group": "প-বর্গ",
+    "letter": "ব",
+    "name": "ব",
+    "audio": "assets/audio/letters/c23.m4a",
+    "words": [
+      {
+        "id": "c23-2",
+        "word": "বাঘ",
+        "meaning": "tiger",
+        "image": "assets/img/words/c23-2.webp",
+        "audio": "assets/audio/words/c23-2.m4a",
+        "spelling": "assets/audio/spelling/c23-2.m4a",
+        "spellingText": "ব, আ-কার, ঘ"
+      },
+      {
+        "id": "c23-1",
+        "word": "বই",
+        "meaning": "book",
+        "image": "assets/img/words/c23.webp",
+        "audio": "assets/audio/words/c23.m4a",
+        "spelling": "assets/audio/spelling/c23.m4a",
+        "spellingText": "ব, হ্রস্ব ই"
+      }
+    ]
+  },
+  {
+    "id": "c24",
+    "part": "consonant",
+    "row": 5,
+    "group": "প-বর্গ",
+    "letter": "ভ",
+    "name": "ভ",
+    "audio": "assets/audio/letters/c24.m4a",
+    "words": [
+      {
+        "id": "c24-2",
+        "word": "ভাত",
+        "meaning": "rice",
+        "image": "assets/img/words/c24-2.webp",
+        "audio": "assets/audio/words/c24-2.m4a",
+        "spelling": "assets/audio/spelling/c24-2.m4a",
+        "spellingText": "ভ, আ-কার, ত"
+      },
+      {
+        "id": "c24-1",
+        "word": "ভাল্লুক",
+        "meaning": "bear",
+        "image": "assets/img/words/c24.webp",
+        "audio": "assets/audio/words/c24.m4a",
+        "spelling": "assets/audio/spelling/c24.m4a",
+        "spellingText": "ভ, আ-কার, ল, ল, হ্রস্ব উ-কার, ক"
+      }
+    ]
+  },
+  {
+    "id": "c25",
+    "part": "consonant",
+    "row": 5,
+    "group": "প-বর্গ",
+    "letter": "ম",
+    "name": "ম",
+    "audio": "assets/audio/letters/c25.m4a",
+    "words": [
+      {
+        "id": "c25-2",
+        "word": "মা",
+        "meaning": "mother",
+        "image": "assets/img/words/c25-2.webp",
+        "audio": "assets/audio/words/c25-2.m4a",
+        "spelling": "assets/audio/spelling/c25-2.m4a",
+        "spellingText": "ম, আ-কার"
+      },
+      {
+        "id": "c25-1",
+        "word": "মাছ",
+        "meaning": "fish",
+        "image": "assets/img/words/c25.webp",
+        "audio": "assets/audio/words/c25.m4a",
+        "spelling": "assets/audio/spelling/c25.m4a",
+        "spellingText": "ম, আ-কার, ছ"
+      }
+    ]
+  },
+  {
+    "id": "c26",
+    "part": "consonant",
+    "row": 6,
+    "group": "অন্তঃস্থ ও উষ্ম",
+    "letter": "য",
+    "name": "অন্তঃস্থ য",
+    "audio": "assets/audio/letters/c26.m4a",
+    "words": [
+      {
+        "id": "c26-1",
+        "word": "যমজ",
+        "meaning": "twins",
+        "image": "assets/img/words/c26.webp",
+        "audio": "assets/audio/words/c26.m4a",
+        "spelling": "assets/audio/spelling/c26.m4a",
+        "spellingText": "অন্তঃস্থ য, ম, বর্গীয় জ"
+      },
+      {
+        "id": "c26-2",
+        "word": "যব",
+        "meaning": "barley",
+        "image": "assets/img/words/c26-2.webp",
+        "audio": "assets/audio/words/c26-2.m4a",
+        "spelling": "assets/audio/spelling/c26-2.m4a",
+        "spellingText": "অন্তঃস্থ য, ব"
+      }
+    ]
+  },
+  {
+    "id": "c27",
+    "part": "consonant",
+    "row": 6,
+    "group": "অন্তঃস্থ ও উষ্ম",
+    "letter": "র",
+    "name": "র",
+    "audio": "assets/audio/letters/c27.m4a",
+    "words": [
+      {
+        "id": "c27-3",
+        "word": "রানী",
+        "meaning": "queen",
+        "image": "assets/img/words/c27-3.webp",
+        "audio": "assets/audio/words/c27-3.m4a",
+        "spelling": "assets/audio/spelling/c27-3.m4a",
+        "spellingText": "র, আ-কার, দন্ত্য ন, দীর্ঘ ঈ-কার"
+      },
+      {
+        "id": "c27-1",
+        "word": "রাজা",
+        "meaning": "king",
+        "image": "assets/img/words/c27.webp",
+        "audio": "assets/audio/words/c27.m4a",
+        "spelling": "assets/audio/spelling/c27.m4a",
+        "spellingText": "র, আ-কার, বর্গীয় জ, আ-কার"
+      },
+      {
+        "id": "c27-2",
+        "word": "রকেট",
+        "meaning": "rocket",
+        "image": "assets/img/words/c27-2.webp",
+        "audio": "assets/audio/words/c27-2.m4a",
+        "spelling": "assets/audio/spelling/c27-2.m4a",
+        "spellingText": "র, ক, এ-কার, ট"
+      }
+    ]
+  },
+  {
+    "id": "c28",
+    "part": "consonant",
+    "row": 6,
+    "group": "অন্তঃস্থ ও উষ্ম",
+    "letter": "ল",
+    "name": "ল",
+    "audio": "assets/audio/letters/c28.m4a",
+    "words": [
+      {
+        "id": "c28-1",
+        "word": "লেবু",
+        "meaning": "lemon",
+        "image": "assets/img/words/c28.webp",
+        "audio": "assets/audio/words/c28.m4a",
+        "spelling": "assets/audio/spelling/c28.m4a",
+        "spellingText": "ল, এ-কার, ব, হ্রস্ব উ-কার"
+      },
+      {
+        "id": "c28-2",
+        "word": "লাটিম",
+        "meaning": "spinning top",
+        "image": "assets/img/words/c28-2.webp",
+        "audio": "assets/audio/words/c28-2.m4a",
+        "spelling": "assets/audio/spelling/c28-2.m4a",
+        "spellingText": "ল, আ-কার, ট, হ্রস্ব ই-কার, ম"
+      }
+    ]
+  },
+  {
+    "id": "c29",
+    "part": "consonant",
+    "row": 6,
+    "group": "অন্তঃস্থ ও উষ্ম",
+    "letter": "শ",
+    "name": "তালব্য শ",
+    "audio": "assets/audio/letters/c29.m4a",
+    "words": [
+      {
+        "id": "c29-1",
+        "word": "শিয়াল",
+        "meaning": "jackal",
+        "image": "assets/img/words/c29.webp",
+        "audio": "assets/audio/words/c29.m4a",
+        "spelling": "assets/audio/spelling/c29.m4a",
+        "spellingText": "তালব্য শ, হ্রস্ব ই-কার, অন্তঃস্থ অ, আ-কার, ল"
+      },
+      {
+        "id": "c29-3",
+        "word": "শামুক",
+        "meaning": "snail",
+        "image": "assets/img/words/c29-3.webp",
+        "audio": "assets/audio/words/c29-3.m4a",
+        "spelling": "assets/audio/spelling/c29-3.m4a",
+        "spellingText": "তালব্য শ, আ-কার, ম, হ্রস্ব উ-কার, ক"
+      },
+      {
+        "id": "c29-2",
+        "word": "শাপলা",
+        "meaning": "water lily",
+        "image": "assets/img/words/c29-2.webp",
+        "audio": "assets/audio/words/c29-2.m4a",
+        "spelling": "assets/audio/spelling/c29-2.m4a",
+        "spellingText": "তালব্য শ, আ-কার, প, ল, আ-কার"
+      }
+    ]
+  },
+  {
+    "id": "c30",
+    "part": "consonant",
+    "row": 6,
+    "group": "অন্তঃস্থ ও উষ্ম",
+    "letter": "ষ",
+    "name": "মূর্ধন্য ষ",
+    "audio": "assets/audio/letters/c30.m4a",
+    "words": [
+      {
+        "id": "c30-1",
+        "word": "ষাঁড়",
+        "meaning": "bull",
+        "image": "assets/img/words/c30.webp",
+        "audio": "assets/audio/words/c30.m4a",
+        "spelling": "assets/audio/spelling/c30.m4a",
+        "spellingText": "মূর্ধন্য ষ, আ-কার, চন্দ্রবিন্দু, ড-য়ে শূন্য ড়"
+      },
+      {
+        "id": "c30-2",
+        "word": "ষোলো",
+        "meaning": "sixteen",
+        "image": "assets/img/words/c30-2.webp",
+        "audio": "assets/audio/words/c30-2.m4a",
+        "spelling": "assets/audio/spelling/c30-2.m4a",
+        "spellingText": "মূর্ধন্য ষ, ও-কার, ল, ও-কার",
+        "note": "সংখ্যা"
+      }
+    ]
+  },
+  {
+    "id": "c31",
+    "part": "consonant",
+    "row": 6,
+    "group": "অন্তঃস্থ ও উষ্ম",
+    "letter": "স",
+    "name": "দন্ত্য স",
+    "audio": "assets/audio/letters/c31.m4a",
+    "words": [
+      {
+        "id": "c31-1",
+        "word": "সিংহ",
+        "meaning": "lion",
+        "image": "assets/img/words/c31.webp",
+        "audio": "assets/audio/words/c31.m4a",
+        "spelling": "assets/audio/spelling/c31.m4a",
+        "spellingText": "দন্ত্য স, হ্রস্ব ই-কার, অনুস্বার, হ"
+      },
+      {
+        "id": "c31-2",
+        "word": "সাপ",
+        "meaning": "snake",
+        "image": "assets/img/words/c31-2.webp",
+        "audio": "assets/audio/words/c31-2.m4a",
+        "spelling": "assets/audio/spelling/c31-2.m4a",
+        "spellingText": "দন্ত্য স, আ-কার, প"
+      }
+    ]
+  },
+  {
+    "id": "c32",
+    "part": "consonant",
+    "row": 6,
+    "group": "অন্তঃস্থ ও উষ্ম",
+    "letter": "হ",
+    "name": "হ",
+    "audio": "assets/audio/letters/c32.m4a",
+    "words": [
+      {
+        "id": "c32-2",
+        "word": "হাতি",
+        "meaning": "elephant",
+        "image": "assets/img/words/c32-2.webp",
+        "audio": "assets/audio/words/c32-2.m4a",
+        "spelling": "assets/audio/spelling/c32-2.m4a",
+        "spellingText": "হ, আ-কার, ত, হ্রস্ব ই-কার"
+      },
+      {
+        "id": "c32-1",
+        "word": "হাঁস",
+        "meaning": "duck",
+        "image": "assets/img/words/c32.webp",
+        "audio": "assets/audio/words/c32.m4a",
+        "spelling": "assets/audio/spelling/c32.m4a",
+        "spellingText": "হ, আ-কার, চন্দ্রবিন্দু, দন্ত্য স"
+      }
+    ]
+  },
+  {
+    "id": "c33",
+    "part": "consonant",
+    "row": 7,
+    "group": "বিশেষ বর্ণ ও চিহ্ন",
+    "letter": "ড়",
+    "name": "ড-য়ে শূন্য ড়",
+    "audio": "assets/audio/letters/c33.m4a",
+    "words": [
+      {
+        "id": "c33-2",
+        "word": "পাহাড়",
+        "meaning": "hill",
+        "image": "assets/img/words/c33-2.webp",
+        "audio": "assets/audio/words/c33-2.m4a",
+        "spelling": "assets/audio/spelling/c33-2.m4a",
+        "spellingText": "প, আ-কার, হ, আ-কার, ড-য়ে শূন্য ড়"
+      },
+      {
+        "id": "c33-1",
+        "word": "ঘোড়া",
+        "meaning": "horse",
+        "image": "assets/img/words/c33.webp",
+        "audio": "assets/audio/words/c33.m4a",
+        "spelling": "assets/audio/spelling/c33.m4a",
+        "spellingText": "ঘ, ও-কার, ড-য়ে শূন্য ড়, আ-কার"
+      }
+    ]
+  },
+  {
+    "id": "c34",
+    "part": "consonant",
+    "row": 7,
+    "group": "বিশেষ বর্ণ ও চিহ্ন",
+    "letter": "ঢ়",
+    "name": "ঢ-য়ে শূন্য ঢ়",
+    "audio": "assets/audio/letters/c34.m4a",
+    "words": [
+      {
+        "id": "c34-1",
+        "word": "আষাঢ়",
+        "meaning": "first month of the rains",
+        "image": "assets/img/words/c34.webp",
+        "audio": "assets/audio/words/c34.m4a",
+        "spelling": "assets/audio/spelling/c34.m4a",
+        "spellingText": "স্বরে আ, মূর্ধন্য ষ, আ-কার, ঢ-য়ে শূন্য ঢ়"
+      },
+      {
+        "id": "c34-2",
+        "word": "গাঢ়",
+        "meaning": "deep (colour)",
+        "image": "assets/img/words/c34-2.webp",
+        "audio": "assets/audio/words/c34-2.m4a",
+        "spelling": "assets/audio/spelling/c34-2.m4a",
+        "spellingText": "গ, আ-কার, ঢ-য়ে শূন্য ঢ়",
+        "note": "বিশেষণ (গাঢ় রং)"
+      }
+    ]
+  },
+  {
+    "id": "c35",
+    "part": "consonant",
+    "row": 7,
+    "group": "বিশেষ বর্ণ ও চিহ্ন",
+    "letter": "য়",
+    "name": "অন্তঃস্থ অ",
+    "audio": "assets/audio/letters/c35.m4a",
+    "words": [
+      {
+        "id": "c35-1",
+        "word": "ময়ূর",
+        "meaning": "peacock",
+        "image": "assets/img/words/c35.webp",
+        "audio": "assets/audio/words/c35.m4a",
+        "spelling": "assets/audio/spelling/c35.m4a",
+        "spellingText": "ম, অন্তঃস্থ অ, দীর্ঘ ঊ-কার, র"
+      },
+      {
+        "id": "c35-2",
+        "word": "টিয়া",
+        "meaning": "parrot",
+        "image": "assets/img/words/c35-2.webp",
+        "audio": "assets/audio/words/c35-2.m4a",
+        "spelling": "assets/audio/spelling/c35-2.m4a",
+        "spellingText": "ট, হ্রস্ব ই-কার, অন্তঃস্থ অ, আ-কার"
+      }
+    ]
+  },
+  {
+    "id": "c36",
+    "part": "consonant",
+    "row": 7,
+    "group": "বিশেষ বর্ণ ও চিহ্ন",
+    "letter": "ৎ",
+    "name": "খণ্ড ত",
+    "audio": "assets/audio/letters/c36.m4a",
+    "words": [
+      {
+        "id": "c36-1",
+        "word": "উৎসব",
+        "meaning": "festival",
+        "image": "assets/img/words/c36.webp",
+        "audio": "assets/audio/words/c36.m4a",
+        "spelling": "assets/audio/spelling/c36.m4a",
+        "spellingText": "হ্রস্ব উ, খণ্ড ত, দন্ত্য স, ব"
+      },
+      {
+        "id": "c36-2",
+        "word": "শরৎ",
+        "meaning": "autumn",
+        "image": "assets/img/words/c36-2.webp",
+        "audio": "assets/audio/words/c36-2.m4a",
+        "spelling": "assets/audio/spelling/c36-2.m4a",
+        "spellingText": "তালব্য শ, র, খণ্ড ত"
+      }
+    ]
+  },
+  {
+    "id": "c37",
+    "part": "consonant",
+    "row": 7,
+    "group": "বিশেষ বর্ণ ও চিহ্ন",
+    "letter": "ং",
+    "name": "অনুস্বার",
+    "audio": "assets/audio/letters/c37.m4a",
+    "words": [
+      {
+        "id": "c37-1",
+        "word": "রং",
+        "meaning": "colour",
+        "image": "assets/img/words/c37.webp",
+        "audio": "assets/audio/words/c37.m4a",
+        "spelling": "assets/audio/spelling/c37.m4a",
+        "spellingText": "র, অনুস্বার"
+      },
+      {
+        "id": "c37-2",
+        "word": "সিংহ",
+        "meaning": "lion",
+        "image": "assets/img/words/c37-2.webp",
+        "audio": "assets/audio/words/c37-2.m4a",
+        "spelling": "assets/audio/spelling/c37-2.m4a",
+        "spellingText": "দন্ত্য স, হ্রস্ব ই-কার, অনুস্বার, হ"
+      }
+    ]
+  },
+  {
+    "id": "c38",
+    "part": "consonant",
+    "row": 7,
+    "group": "বিশেষ বর্ণ ও চিহ্ন",
+    "letter": "ঃ",
+    "name": "বিসর্গ",
+    "audio": "assets/audio/letters/c38.m4a",
+    "words": [
+      {
+        "id": "c38-1",
+        "word": "দুঃখ",
+        "meaning": "sadness",
+        "image": "assets/img/words/c38.webp",
+        "audio": "assets/audio/words/c38.m4a",
+        "spelling": "assets/audio/spelling/c38.m4a",
+        "spellingText": "দ, হ্রস্ব উ-কার, বিসর্গ, খ",
+        "note": "অনুভূতির শব্দ"
+      },
+      {
+        "id": "c38-2",
+        "word": "উঃ",
+        "meaning": "ouch",
+        "image": "assets/img/words/c38-2.webp",
+        "audio": "assets/audio/words/c38-2.m4a",
+        "spelling": "assets/audio/spelling/c38-2.m4a",
+        "spellingText": "হ্রস্ব উ, বিসর্গ",
+        "note": "ব্যথার শব্দ (বিশেষ্য নয়)"
+      }
+    ]
+  },
+  {
+    "id": "c39",
+    "part": "consonant",
+    "row": 7,
+    "group": "বিশেষ বর্ণ ও চিহ্ন",
+    "letter": "ঁ",
+    "name": "চন্দ্রবিন্দু",
+    "audio": "assets/audio/letters/c39.m4a",
+    "words": [
+      {
+        "id": "c39-1",
+        "word": "চাঁদ",
+        "meaning": "moon",
+        "image": "assets/img/words/c39.webp",
+        "audio": "assets/audio/words/c39.m4a",
+        "spelling": "assets/audio/spelling/c39.m4a",
+        "spellingText": "চ, আ-কার, চন্দ্রবিন্দু, দ"
+      },
+      {
+        "id": "c39-2",
+        "word": "হাঁস",
+        "meaning": "duck",
+        "image": "assets/img/words/c39-2.webp",
+        "audio": "assets/audio/words/c39-2.m4a",
+        "spelling": "assets/audio/spelling/c39-2.m4a",
+        "spellingText": "হ, আ-কার, চন্দ্রবিন্দু, দন্ত্য স"
+      }
+    ]
+  }
+]

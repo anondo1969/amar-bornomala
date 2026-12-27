@@ -1,0 +1,911 @@
+[
+  {
+    "id": "n000",
+    "n": 0,
+    "part": 1,
+    "numeral": "০",
+    "word": "শূন্য",
+    "audio": "assets/audio/numbers/000.m4a",
+    "image": "assets/img/numbers/000.webp"
+  },
+  {
+    "id": "n001",
+    "n": 1,
+    "part": 1,
+    "numeral": "১",
+    "word": "এক",
+    "audio": "assets/audio/numbers/001.m4a",
+    "image": "assets/img/numbers/001.webp"
+  },
+  {
+    "id": "n002",
+    "n": 2,
+    "part": 1,
+    "numeral": "২",
+    "word": "দুই",
+    "audio": "assets/audio/numbers/002.m4a",
+    "image": "assets/img/numbers/002.webp"
+  },
+  {
+    "id": "n003",
+    "n": 3,
+    "part": 1,
+    "numeral": "৩",
+    "word": "তিন",
+    "audio": "assets/audio/numbers/003.m4a",
+    "image": "assets/img/numbers/003.webp"
+  },
+  {
+    "id": "n004",
+    "n": 4,
+    "part": 1,
+    "numeral": "৪",
+    "word": "চার",
+    "audio": "assets/audio/numbers/004.m4a",
+    "image": "assets/img/numbers/004.webp"
+  },
+  {
+    "id": "n005",
+    "n": 5,
+    "part": 1,
+    "numeral": "৫",
+    "word": "পাঁচ",
+    "audio": "assets/audio/numbers/005.m4a",
+    "image": "assets/img/numbers/005.webp"
+  },
+  {
+    "id": "n006",
+    "n": 6,
+    "part": 1,
+    "numeral": "৬",
+    "word": "ছয়",
+    "audio": "assets/audio/numbers/006.m4a",
+    "image": "assets/img/numbers/006.webp"
+  },
+  {
+    "id": "n007",
+    "n": 7,
+    "part": 1,
+    "numeral": "৭",
+    "word": "সাত",
+    "audio": "assets/audio/numbers/007.m4a",
+    "image": "assets/img/numbers/007.webp"
+  },
+  {
+    "id": "n008",
+    "n": 8,
+    "part": 1,
+    "numeral": "৮",
+    "word": "আট",
+    "audio": "assets/audio/numbers/008.m4a",
+    "image": "assets/img/numbers/008.webp"
+  },
+  {
+    "id": "n009",
+    "n": 9,
+    "part": 1,
+    "numeral": "৯",
+    "word": "নয়",
+    "audio": "assets/audio/numbers/009.m4a",
+    "image": "assets/img/numbers/009.webp"
+  },
+  {
+    "id": "n010",
+    "n": 10,
+    "part": 1,
+    "numeral": "১০",
+    "word": "দশ",
+    "audio": "assets/audio/numbers/010.m4a",
+    "image": "assets/img/numbers/010.webp"
+  },
+  {
+    "id": "n011",
+    "n": 11,
+    "part": 1,
+    "numeral": "১১",
+    "word": "এগারো",
+    "audio": "assets/audio/numbers/011.m4a",
+    "image": "assets/img/numbers/011.webp"
+  },
+  {
+    "id": "n012",
+    "n": 12,
+    "part": 1,
+    "numeral": "১২",
+    "word": "বারো",
+    "audio": "assets/audio/numbers/012.m4a",
+    "image": "assets/img/numbers/012.webp"
+  },
+  {
+    "id": "n013",
+    "n": 13,
+    "part": 1,
+    "numeral": "১৩",
+    "word": "তেরো",
+    "audio": "assets/audio/numbers/013.m4a",
+    "image": "assets/img/numbers/013.webp"
+  },
+  {
+    "id": "n014",
+    "n": 14,
+    "part": 1,
+    "numeral": "১৪",
+    "word": "চৌদ্দ",
+    "audio": "assets/audio/numbers/014.m4a",
+    "image": "assets/img/numbers/014.webp"
+  },
+  {
+    "id": "n015",
+    "n": 15,
+    "part": 1,
+    "numeral": "১৫",
+    "word": "পনেরো",
+    "audio": "assets/audio/numbers/015.m4a",
+    "image": "assets/img/numbers/015.webp"
+  },
+  {
+    "id": "n016",
+    "n": 16,
+    "part": 1,
+    "numeral": "১৬",
+    "word": "ষোলো",
+    "audio": "assets/audio/numbers/016.m4a",
+    "image": "assets/img/numbers/016.webp"
+  },
+  {
+    "id": "n017",
+    "n": 17,
+    "part": 1,
+    "numeral": "১৭",
+    "word": "সতেরো",
+    "audio": "assets/audio/numbers/017.m4a",
+    "image": "assets/img/numbers/017.webp"
+  },
+  {
+    "id": "n018",
+    "n": 18,
+    "part": 1,
+    "numeral": "১৮",
+    "word": "আঠারো",
+    "audio": "assets/audio/numbers/018.m4a",
+    "image": "assets/img/numbers/018.webp"
+  },
+  {
+    "id": "n019",
+    "n": 19,
+    "part": 1,
+    "numeral": "১৯",
+    "word": "উনিশ",
+    "audio": "assets/audio/numbers/019.m4a",
+    "image": "assets/img/numbers/019.webp"
+  },
+  {
+    "id": "n020",
+    "n": 20,
+    "part": 1,
+    "numeral": "২০",
+    "word": "বিশ",
+    "audio": "assets/audio/numbers/020.m4a",
+    "image": "assets/img/numbers/020.webp"
+  },
+  {
+    "id": "n021",
+    "n": 21,
+    "part": 1,
+    "numeral": "২১",
+    "word": "একুশ",
+    "audio": "assets/audio/numbers/021.m4a",
+    "image": "assets/img/numbers/021.webp"
+  },
+  {
+    "id": "n022",
+    "n": 22,
+    "part": 1,
+    "numeral": "২২",
+    "word": "বাইশ",
+    "audio": "assets/audio/numbers/022.m4a",
+    "image": "assets/img/numbers/022.webp"
+  },
+  {
+    "id": "n023",
+    "n": 23,
+    "part": 1,
+    "numeral": "২৩",
+    "word": "তেইশ",
+    "audio": "assets/audio/numbers/023.m4a",
+    "image": "assets/img/numbers/023.webp"
+  },
+  {
+    "id": "n024",
+    "n": 24,
+    "part": 1,
+    "numeral": "২৪",
+    "word": "চব্বিশ",
+    "audio": "assets/audio/numbers/024.m4a",
+    "image": "assets/img/numbers/024.webp"
+  },
+  {
+    "id": "n025",
+    "n": 25,
+    "part": 1,
+    "numeral": "২৫",
+    "word": "পঁচিশ",
+    "audio": "assets/audio/numbers/025.m4a",
+    "image": "assets/img/numbers/025.webp"
+  },
+  {
+    "id": "n026",
+    "n": 26,
+    "part": 1,
+    "numeral": "২৬",
+    "word": "ছাব্বিশ",
+    "audio": "assets/audio/numbers/026.m4a",
+    "image": "assets/img/numbers/026.webp"
+  },
+  {
+    "id": "n027",
+    "n": 27,
+    "part": 1,
+    "numeral": "২৭",
+    "word": "সাতাশ",
+    "audio": "assets/audio/numbers/027.m4a",
+    "image": "assets/img/numbers/027.webp"
+  },
+  {
+    "id": "n028",
+    "n": 28,
+    "part": 1,
+    "numeral": "২৮",
+    "word": "আটাশ",
+    "audio": "assets/audio/numbers/028.m4a",
+    "image": "assets/img/numbers/028.webp"
+  },
+  {
+    "id": "n029",
+    "n": 29,
+    "part": 1,
+    "numeral": "২৯",
+    "word": "ঊনত্রিশ",
+    "audio": "assets/audio/numbers/029.m4a",
+    "image": "assets/img/numbers/029.webp"
+  },
+  {
+    "id": "n030",
+    "n": 30,
+    "part": 1,
+    "numeral": "৩০",
+    "word": "ত্রিশ",
+    "audio": "assets/audio/numbers/030.m4a",
+    "image": "assets/img/numbers/030.webp"
+  },
+  {
+    "id": "n031",
+    "n": 31,
+    "part": 2,
+    "numeral": "৩১",
+    "word": "একত্রিশ",
+    "audio": "assets/audio/numbers/031.m4a",
+    "image": "assets/img/numbers/031.webp"
+  },
+  {
+    "id": "n032",
+    "n": 32,
+    "part": 2,
+    "numeral": "৩২",
+    "word": "বত্রিশ",
+    "audio": "assets/audio/numbers/032.m4a",
+    "image": "assets/img/numbers/032.webp"
+  },
+  {
+    "id": "n033",
+    "n": 33,
+    "part": 2,
+    "numeral": "৩৩",
+    "word": "তেত্রিশ",
+    "audio": "assets/audio/numbers/033.m4a",
+    "image": "assets/img/numbers/033.webp"
+  },
+  {
+    "id": "n034",
+    "n": 34,
+    "part": 2,
+    "numeral": "৩৪",
+    "word": "চৌত্রিশ",
+    "audio": "assets/audio/numbers/034.m4a",
+    "image": "assets/img/numbers/034.webp"
+  },
+  {
+    "id": "n035",
+    "n": 35,
+    "part": 2,
+    "numeral": "৩৫",
+    "word": "পঁয়ত্রিশ",
+    "audio": "assets/audio/numbers/035.m4a",
+    "image": "assets/img/numbers/035.webp"
+  },
+  {
+    "id": "n036",
+    "n": 36,
+    "part": 2,
+    "numeral": "৩৬",
+    "word": "ছত্রিশ",
+    "audio": "assets/audio/numbers/036.m4a",
+    "image": "assets/img/numbers/036.webp"
+  },
+  {
+    "id": "n037",
+    "n": 37,
+    "part": 2,
+    "numeral": "৩৭",
+    "word": "সাঁইত্রিশ",
+    "audio": "assets/audio/numbers/037.m4a",
+    "image": "assets/img/numbers/037.webp"
+  },
+  {
+    "id": "n038",
+    "n": 38,
+    "part": 2,
+    "numeral": "৩৮",
+    "word": "আটত্রিশ",
+    "audio": "assets/audio/numbers/038.m4a",
+    "image": "assets/img/numbers/038.webp"
+  },
+  {
+    "id": "n039",
+    "n": 39,
+    "part": 2,
+    "numeral": "৩৯",
+    "word": "ঊনচল্লিশ",
+    "audio": "assets/audio/numbers/039.m4a",
+    "image": "assets/img/numbers/039.webp"
+  },
+  {
+    "id": "n040",
+    "n": 40,
+    "part": 2,
+    "numeral": "৪০",
+    "word": "চল্লিশ",
+    "audio": "assets/audio/numbers/040.m4a",
+    "image": "assets/img/numbers/040.webp"
+  },
+  {
+    "id": "n041",
+    "n": 41,
+    "part": 2,
+    "numeral": "৪১",
+    "word": "একচল্লিশ",
+    "audio": "assets/audio/numbers/041.m4a",
+    "image": "assets/img/numbers/041.webp"
+  },
+  {
+    "id": "n042",
+    "n": 42,
+    "part": 2,
+    "numeral": "৪২",
+    "word": "বিয়াল্লিশ",
+    "audio": "assets/audio/numbers/042.m4a",
+    "image": "assets/img/numbers/042.webp"
+  },
+  {
+    "id": "n043",
+    "n": 43,
+    "part": 2,
+    "numeral": "৪৩",
+    "word": "তেতাল্লিশ",
+    "audio": "assets/audio/numbers/043.m4a",
+    "image": "assets/img/numbers/043.webp"
+  },
+  {
+    "id": "n044",
+    "n": 44,
+    "part": 2,
+    "numeral": "৪৪",
+    "word": "চুয়াল্লিশ",
+    "audio": "assets/audio/numbers/044.m4a",
+    "image": "assets/img/numbers/044.webp"
+  },
+  {
+    "id": "n045",
+    "n": 45,
+    "part": 2,
+    "numeral": "৪৫",
+    "word": "পঁয়তাল্লিশ",
+    "audio": "assets/audio/numbers/045.m4a",
+    "image": "assets/img/numbers/045.webp"
+  },
+  {
+    "id": "n046",
+    "n": 46,
+    "part": 2,
+    "numeral": "৪৬",
+    "word": "ছেচল্লিশ",
+    "audio": "assets/audio/numbers/046.m4a",
+    "image": "assets/img/numbers/046.webp"
+  },
+  {
+    "id": "n047",
+    "n": 47,
+    "part": 2,
+    "numeral": "৪৭",
+    "word": "সাতচল্লিশ",
+    "audio": "assets/audio/numbers/047.m4a",
+    "image": "assets/img/numbers/047.webp"
+  },
+  {
+    "id": "n048",
+    "n": 48,
+    "part": 2,
+    "numeral": "৪৮",
+    "word": "আটচল্লিশ",
+    "audio": "assets/audio/numbers/048.m4a",
+    "image": "assets/img/numbers/048.webp"
+  },
+  {
+    "id": "n049",
+    "n": 49,
+    "part": 2,
+    "numeral": "৪৯",
+    "word": "ঊনপঞ্চাশ",
+    "audio": "assets/audio/numbers/049.m4a",
+    "image": "assets/img/numbers/049.webp"
+  },
+  {
+    "id": "n050",
+    "n": 50,
+    "part": 2,
+    "numeral": "৫০",
+    "word": "পঞ্চাশ",
+    "audio": "assets/audio/numbers/050.m4a",
+    "image": "assets/img/numbers/050.webp"
+  },
+  {
+    "id": "n051",
+    "n": 51,
+    "part": 2,
+    "numeral": "৫১",
+    "word": "একান্ন",
+    "audio": "assets/audio/numbers/051.m4a",
+    "image": "assets/img/numbers/051.webp"
+  },
+  {
+    "id": "n052",
+    "n": 52,
+    "part": 2,
+    "numeral": "৫২",
+    "word": "বায়ান্ন",
+    "audio": "assets/audio/numbers/052.m4a",
+    "image": "assets/img/numbers/052.webp"
+  },
+  {
+    "id": "n053",
+    "n": 53,
+    "part": 2,
+    "numeral": "৫৩",
+    "word": "তিপ্পান্ন",
+    "audio": "assets/audio/numbers/053.m4a",
+    "image": "assets/img/numbers/053.webp"
+  },
+  {
+    "id": "n054",
+    "n": 54,
+    "part": 2,
+    "numeral": "৫৪",
+    "word": "চুয়ান্ন",
+    "audio": "assets/audio/numbers/054.m4a",
+    "image": "assets/img/numbers/054.webp"
+  },
+  {
+    "id": "n055",
+    "n": 55,
+    "part": 2,
+    "numeral": "৫৫",
+    "word": "পঞ্চান্ন",
+    "audio": "assets/audio/numbers/055.m4a",
+    "image": "assets/img/numbers/055.webp"
+  },
+  {
+    "id": "n056",
+    "n": 56,
+    "part": 2,
+    "numeral": "৫৬",
+    "word": "ছাপ্পান্ন",
+    "audio": "assets/audio/numbers/056.m4a",
+    "image": "assets/img/numbers/056.webp"
+  },
+  {
+    "id": "n057",
+    "n": 57,
+    "part": 2,
+    "numeral": "৫৭",
+    "word": "সাতান্ন",
+    "audio": "assets/audio/numbers/057.m4a",
+    "image": "assets/img/numbers/057.webp"
+  },
+  {
+    "id": "n058",
+    "n": 58,
+    "part": 2,
+    "numeral": "৫৮",
+    "word": "আটান্ন",
+    "audio": "assets/audio/numbers/058.m4a",
+    "image": "assets/img/numbers/058.webp"
+  },
+  {
+    "id": "n059",
+    "n": 59,
+    "part": 2,
+    "numeral": "৫৯",
+    "word": "ঊনষাট",
+    "audio": "assets/audio/numbers/059.m4a",
+    "image": "assets/img/numbers/059.webp"
+  },
+  {
+    "id": "n060",
+    "n": 60,
+    "part": 2,
+    "numeral": "৬০",
+    "word": "ষাট",
+    "audio": "assets/audio/numbers/060.m4a",
+    "image": "assets/img/numbers/060.webp"
+  },
+  {
+    "id": "n061",
+    "n": 61,
+    "part": 2,
+    "numeral": "৬১",
+    "word": "একষট্টি",
+    "audio": "assets/audio/numbers/061.m4a",
+    "image": "assets/img/numbers/061.webp"
+  },
+  {
+    "id": "n062",
+    "n": 62,
+    "part": 2,
+    "numeral": "৬২",
+    "word": "বাষট্টি",
+    "audio": "assets/audio/numbers/062.m4a",
+    "image": "assets/img/numbers/062.webp"
+  },
+  {
+    "id": "n063",
+    "n": 63,
+    "part": 2,
+    "numeral": "৬৩",
+    "word": "তেষট্টি",
+    "audio": "assets/audio/numbers/063.m4a",
+    "image": "assets/img/numbers/063.webp"
+  },
+  {
+    "id": "n064",
+    "n": 64,
+    "part": 2,
+    "numeral": "৬৪",
+    "word": "চৌষট্টি",
+    "audio": "assets/audio/numbers/064.m4a",
+    "image": "assets/img/numbers/064.webp"
+  },
+  {
+    "id": "n065",
+    "n": 65,
+    "part": 2,
+    "numeral": "৬৫",
+    "word": "পঁয়ষট্টি",
+    "audio": "assets/audio/numbers/065.m4a",
+    "image": "assets/img/numbers/065.webp"
+  },
+  {
+    "id": "n066",
+    "n": 66,
+    "part": 2,
+    "numeral": "৬৬",
+    "word": "ছেষট্টি",
+    "audio": "assets/audio/numbers/066.m4a",
+    "image": "assets/img/numbers/066.webp"
+  },
+  {
+    "id": "n067",
+    "n": 67,
+    "part": 2,
+    "numeral": "৬৭",
+    "word": "সাতষট্টি",
+    "audio": "assets/audio/numbers/067.m4a",
+    "image": "assets/img/numbers/067.webp"
+  },
+  {
+    "id": "n068",
+    "n": 68,
+    "part": 2,
+    "numeral": "৬৮",
+    "word": "আটষট্টি",
+    "audio": "assets/audio/numbers/068.m4a",
+    "image": "assets/img/numbers/068.webp"
+  },
+  {
+    "id": "n069",
+    "n": 69,
+    "part": 2,
+    "numeral": "৬৯",
+    "word": "ঊনসত্তর",
+    "audio": "assets/audio/numbers/069.m4a",
+    "image": "assets/img/numbers/069.webp"
+  },
+  {
+    "id": "n070",
+    "n": 70,
+    "part": 2,
+    "numeral": "৭০",
+    "word": "সত্তর",
+    "audio": "assets/audio/numbers/070.m4a",
+    "image": "assets/img/numbers/070.webp"
+  },
+  {
+    "id": "n071",
+    "n": 71,
+    "part": 2,
+    "numeral": "৭১",
+    "word": "একাত্তর",
+    "audio": "assets/audio/numbers/071.m4a",
+    "image": "assets/img/numbers/071.webp"
+  },
+  {
+    "id": "n072",
+    "n": 72,
+    "part": 2,
+    "numeral": "৭২",
+    "word": "বাহাত্তর",
+    "audio": "assets/audio/numbers/072.m4a",
+    "image": "assets/img/numbers/072.webp"
+  },
+  {
+    "id": "n073",
+    "n": 73,
+    "part": 2,
+    "numeral": "৭৩",
+    "word": "তিয়াত্তর",
+    "audio": "assets/audio/numbers/073.m4a",
+    "image": "assets/img/numbers/073.webp"
+  },
+  {
+    "id": "n074",
+    "n": 74,
+    "part": 2,
+    "numeral": "৭৪",
+    "word": "চুয়াত্তর",
+    "audio": "assets/audio/numbers/074.m4a",
+    "image": "assets/img/numbers/074.webp"
+  },
+  {
+    "id": "n075",
+    "n": 75,
+    "part": 2,
+    "numeral": "৭৫",
+    "word": "পঁচাত্তর",
+    "audio": "assets/audio/numbers/075.m4a",
+    "image": "assets/img/numbers/075.webp"
+  },
+  {
+    "id": "n076",
+    "n": 76,
+    "part": 2,
+    "numeral": "৭৬",
+    "word": "ছিয়াত্তর",
+    "audio": "assets/audio/numbers/076.m4a",
+    "image": "assets/img/numbers/076.webp"
+  },
+  {
+    "id": "n077",
+    "n": 77,
+    "part": 2,
+    "numeral": "৭৭",
+    "word": "সাতাত্তর",
+    "audio": "assets/audio/numbers/077.m4a",
+    "image": "assets/img/numbers/077.webp"
+  },
+  {
+    "id": "n078",
+    "n": 78,
+    "part": 2,
+    "numeral": "৭৮",
+    "word": "আটাত্তর",
+    "audio": "assets/audio/numbers/078.m4a",
+    "image": "assets/img/numbers/078.webp"
+  },
+  {
+    "id": "n079",
+    "n": 79,
+    "part": 2,
+    "numeral": "৭৯",
+    "word": "ঊনআশি",
+    "audio": "assets/audio/numbers/079.m4a",
+    "image": "assets/img/numbers/079.webp"
+  },
+  {
+    "id": "n080",
+    "n": 80,
+    "part": 2,
+    "numeral": "৮০",
+    "word": "আশি",
+    "audio": "assets/audio/numbers/080.m4a",
+    "image": "assets/img/numbers/080.webp"
+  },
+  {
+    "id": "n081",
+    "n": 81,
+    "part": 2,
+    "numeral": "৮১",
+    "word": "একাশি",
+    "audio": "assets/audio/numbers/081.m4a",
+    "image": "assets/img/numbers/081.webp"
+  },
+  {
+    "id": "n082",
+    "n": 82,
+    "part": 2,
+    "numeral": "৮২",
+    "word": "বিরাশি",
+    "audio": "assets/audio/numbers/082.m4a",
+    "image": "assets/img/numbers/082.webp"
+  },
+  {
+    "id": "n083",
+    "n": 83,
+    "part": 2,
+    "numeral": "৮৩",
+    "word": "তিরাশি",
+    "audio": "assets/audio/numbers/083.m4a",
+    "image": "assets/img/numbers/083.webp"
+  },
+  {
+    "id": "n084",
+    "n": 84,
+    "part": 2,
+    "numeral": "৮৪",
+    "word": "চুরাশি",
+    "audio": "assets/audio/numbers/084.m4a",
+    "image": "assets/img/numbers/084.webp"
+  },
+  {
+    "id": "n085",
+    "n": 85,
+    "part": 2,
+    "numeral": "৮৫",
+    "word": "পঁচাশি",
+    "audio": "assets/audio/numbers/085.m4a",
+    "image": "assets/img/numbers/085.webp"
+  },
+  {
+    "id": "n086",
+    "n": 86,
+    "part": 2,
+    "numeral": "৮৬",
+    "word": "ছিয়াশি",
+    "audio": "assets/audio/numbers/086.m4a",
+    "image": "assets/img/numbers/086.webp"
+  },
+  {
+    "id": "n087",
+    "n": 87,
+    "part": 2,
+    "numeral": "৮৭",
+    "word": "সাতাশি",
+    "audio": "assets/audio/numbers/087.m4a",
+    "image": "assets/img/numbers/087.webp"
+  },
+  {
+    "id": "n088",
+    "n": 88,
+    "part": 2,
+    "numeral": "৮৮",
+    "word": "আটাশি",
+    "audio": "assets/audio/numbers/088.m4a",
+    "image": "assets/img/numbers/088.webp"
+  },
+  {
+    "id": "n089",
+    "n": 89,
+    "part": 2,
+    "numeral": "৮৯",
+    "word": "ঊননব্বই",
+    "audio": "assets/audio/numbers/089.m4a",
+    "image": "assets/img/numbers/089.webp"
+  },
+  {
+    "id": "n090",
+    "n": 90,
+    "part": 2,
+    "numeral": "৯০",
+    "word": "নব্বই",
+    "audio": "assets/audio/numbers/090.m4a",
+    "image": "assets/img/numbers/090.webp"
+  },
+  {
+    "id": "n091",
+    "n": 91,
+    "part": 2,
+    "numeral": "৯১",
+    "word": "একানব্বই",
+    "audio": "assets/audio/numbers/091.m4a",
+    "image": "assets/img/numbers/091.webp"
+  },
+  {
+    "id": "n092",
+    "n": 92,
+    "part": 2,
+    "numeral": "৯২",
+    "word": "বিরানব্বই",
+    "audio": "assets/audio/numbers/092.m4a",
+    "image": "assets/img/numbers/092.webp"
+  },
+  {
+    "id": "n093",
+    "n": 93,
+    "part": 2,
+    "numeral": "৯৩",
+    "word": "তিরানব্বই",
+    "audio": "assets/audio/numbers/093.m4a",
+    "image": "assets/img/numbers/093.webp"
+  },
+  {
+    "id": "n094",
+    "n": 94,
+    "part": 2,
+    "numeral": "৯৪",
+    "word": "চুরানব্বই",
+    "audio": "assets/audio/numbers/094.m4a",
+    "image": "assets/img/numbers/094.webp"
+  },
+  {
+    "id": "n095",
+    "n": 95,
+    "part": 2,
+    "numeral": "৯৫",
+    "word": "পঁচানব্বই",
+    "audio": "assets/audio/numbers/095.m4a",
+    "image": "assets/img/numbers/095.webp"
+  },
+  {
+    "id": "n096",
+    "n": 96,
+    "part": 2,
+    "numeral": "৯৬",
+    "word": "ছিয়ানব্বই",
+    "audio": "assets/audio/numbers/096.m4a",
+    "image": "assets/img/numbers/096.webp"
+  },
+  {
+    "id": "n097",
+    "n": 97,
+    "part": 2,
+    "numeral": "৯৭",
+    "word": "সাতানব্বই",
+    "audio": "assets/audio/numbers/097.m4a",
+    "image": "assets/img/numbers/097.webp"
+  },
+  {
+    "id": "n098",
+    "n": 98,
+    "part": 2,
+    "numeral": "৯৮",
+    "word": "আটানব্বই",
+    "audio": "assets/audio/numbers/098.m4a",
+    "image": "assets/img/numbers/098.webp"
+  },
+  {
+    "id": "n099",
+    "n": 99,
+    "part": 2,
+    "numeral": "৯৯",
+    "word": "নিরানব্বই",
+    "audio": "assets/audio/numbers/099.m4a",
+    "image": "assets/img/numbers/099.webp"
+  },
+  {
+    "id": "n100",
+    "n": 100,
+    "part": 2,
+    "numeral": "১০০",
+    "word": "একশো",
+    "audio": "assets/audio/numbers/100.m4a",
+    "image": "assets/img/numbers/100.webp"
+  }
+]

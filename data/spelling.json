@@ -1,0 +1,532 @@
+{
+  "about": "Spoken parts of a spelling besides the letters: vowel signs (কার), হসন্ত, ফলা, রেফ, the optional connectors (-য়ে before a ফলা, রেফ or হসন্ত; যুক্ত after a যুক্তবর্ণ) and punctuation. 'label' is used in written spelling texts (data/letters.json) and in settings; 'speak' is what the stock clip assets/audio/signs/<key>.m4a says. Read by the app and by scripts/make_voice.py and gemini_voice.py. 'example' (কার, ফলা, রেফ) is a word shown small under the sign in the menu, for a grown-up to read aloud. 'groups' names the groups in the order the menu and the voice page show them. 'conjuncts' are the menu's যুক্তবর্ণ with their example words.",
+  "groups": [
+    {
+      "key": "kar",
+      "title": "কার-চিহ্ন"
+    },
+    {
+      "key": "hasanta",
+      "title": "হসন্ত"
+    },
+    {
+      "key": "phola",
+      "title": "ফলা"
+    },
+    {
+      "key": "reph",
+      "title": "রেফ"
+    },
+    {
+      "key": "connector",
+      "title": "সংযোগ (বানান সহজ করতে)"
+    },
+    {
+      "key": "punct",
+      "title": "বিরামচিহ্ন"
+    }
+  ],
+  "parts": [
+    {
+      "key": "aa",
+      "group": "kar",
+      "chars": "া",
+      "label": "আ-কার",
+      "speak": "আ-কার",
+      "example": "মা"
+    },
+    {
+      "key": "i",
+      "group": "kar",
+      "chars": "ি",
+      "label": "ই-কার",
+      "speak": "হ্রস্ব ই-কার",
+      "example": "চিনি"
+    },
+    {
+      "key": "ii",
+      "group": "kar",
+      "chars": "ী",
+      "label": "ঈ-কার",
+      "speak": "দীর্ঘ ঈ-কার",
+      "example": "নদী"
+    },
+    {
+      "key": "u",
+      "group": "kar",
+      "chars": "ু",
+      "label": "উ-কার",
+      "speak": "হ্রস্ব উ-কার",
+      "example": "গরু"
+    },
+    {
+      "key": "uu",
+      "group": "kar",
+      "chars": "ূ",
+      "label": "ঊ-কার",
+      "speak": "দীর্ঘ ঊ-কার",
+      "example": "ভূত"
+    },
+    {
+      "key": "ri",
+      "group": "kar",
+      "chars": "ৃ",
+      "label": "ঋ-কার",
+      "speak": "ঋ-কার",
+      "example": "বৃষ্টি"
+    },
+    {
+      "key": "e",
+      "group": "kar",
+      "chars": "ে",
+      "label": "এ-কার",
+      "speak": "এ-কার",
+      "example": "মেঘ"
+    },
+    {
+      "key": "oi",
+      "group": "kar",
+      "chars": "ৈ",
+      "label": "ঐ-কার",
+      "speak": "ঐ-কার",
+      "example": "বৈশাখ"
+    },
+    {
+      "key": "o",
+      "group": "kar",
+      "chars": "ো",
+      "label": "ও-কার",
+      "speak": "ও-কার",
+      "example": "বোন"
+    },
+    {
+      "key": "ou",
+      "group": "kar",
+      "chars": "ৌ",
+      "label": "ঔ-কার",
+      "speak": "ঔ-কার",
+      "example": "নৌকা"
+    },
+    {
+      "key": "hasanta",
+      "group": "hasanta",
+      "chars": "্",
+      "label": "হসন্ত",
+      "speak": "হসন্ত",
+      "example": "উদ্‌\u200cবিড়াল"
+    },
+    {
+      "key": "ja-phola",
+      "group": "phola",
+      "chars": "য",
+      "label": "য-ফলা",
+      "speak": "য-ফলা",
+      "example": "ব্যাঙ"
+    },
+    {
+      "key": "ra-phola",
+      "group": "phola",
+      "chars": "র",
+      "label": "র-ফলা",
+      "speak": "র-ফলা",
+      "example": "প্রজাপতি"
+    },
+    {
+      "key": "ba-phola",
+      "group": "phola",
+      "chars": "ব",
+      "label": "ব-ফলা",
+      "speak": "ব-ফলা",
+      "example": "দ্বীপ"
+    },
+    {
+      "key": "ma-phola",
+      "group": "phola",
+      "chars": "ম",
+      "label": "ম-ফলা",
+      "speak": "ম-ফলা",
+      "example": "পদ্ম"
+    },
+    {
+      "key": "la-phola",
+      "group": "phola",
+      "chars": "ল",
+      "label": "ল-ফলা",
+      "speak": "ল-ফলা",
+      "example": "ক্লান্ত"
+    },
+    {
+      "key": "na-phola",
+      "group": "phola",
+      "chars": "ন",
+      "label": "ন-ফলা",
+      "speak": "দন্ত্য ন-ফলা",
+      "example": "যত্ন"
+    },
+    {
+      "key": "nna-phola",
+      "group": "phola",
+      "chars": "ণ",
+      "label": "ণ-ফলা",
+      "speak": "মূর্ধন্য ণ-ফলা",
+      "example": "উষ্ণ"
+    },
+    {
+      "key": "reph",
+      "group": "reph",
+      "chars": "র",
+      "label": "রেফ",
+      "speak": "রেফ",
+      "example": "সূর্য"
+    },
+    {
+      "key": "ye",
+      "group": "connector",
+      "chars": "",
+      "label": "-য়ে",
+      "speak": "য়ে"
+    },
+    {
+      "key": "jukto",
+      "group": "connector",
+      "chars": "",
+      "label": "যুক্ত",
+      "speak": "যুক্ত"
+    },
+    {
+      "key": "dari",
+      "group": "punct",
+      "chars": "।",
+      "label": "দাঁড়ি",
+      "speak": "দাঁড়ি"
+    },
+    {
+      "key": "comma",
+      "group": "punct",
+      "chars": ",",
+      "label": "কমা",
+      "speak": "কমা"
+    },
+    {
+      "key": "semicolon",
+      "group": "punct",
+      "chars": ";",
+      "label": "সেমিকোলন",
+      "speak": "সেমিকোলন"
+    },
+    {
+      "key": "colon",
+      "group": "punct",
+      "chars": ":",
+      "label": "কোলন",
+      "speak": "কোলন"
+    },
+    {
+      "key": "question",
+      "group": "punct",
+      "chars": "?",
+      "label": "প্রশ্নবোধক চিহ্ন",
+      "speak": "প্রশ্নবোধক চিহ্ন"
+    },
+    {
+      "key": "exclamation",
+      "group": "punct",
+      "chars": "!",
+      "label": "বিস্ময়সূচক চিহ্ন",
+      "speak": "বিস্ময়সূচক চিহ্ন"
+    },
+    {
+      "key": "hyphen",
+      "group": "punct",
+      "chars": "-",
+      "label": "হাইফেন",
+      "speak": "হাইফেন"
+    },
+    {
+      "key": "dash",
+      "group": "punct",
+      "chars": "–—",
+      "label": "ড্যাশ",
+      "speak": "ড্যাশ"
+    },
+    {
+      "key": "quote",
+      "group": "punct",
+      "chars": "\"“”‘",
+      "label": "উদ্ধৃতি চিহ্ন",
+      "speak": "উদ্ধৃতি চিহ্ন"
+    },
+    {
+      "key": "ilek",
+      "group": "punct",
+      "chars": "'’",
+      "label": "ইলেক",
+      "speak": "ইলেক"
+    },
+    {
+      "key": "paren",
+      "group": "punct",
+      "chars": "()",
+      "label": "প্রথম বন্ধনী",
+      "speak": "প্রথম বন্ধনী"
+    },
+    {
+      "key": "brace",
+      "group": "punct",
+      "chars": "{}",
+      "label": "দ্বিতীয় বন্ধনী",
+      "speak": "দ্বিতীয় বন্ধনী"
+    },
+    {
+      "key": "bracket",
+      "group": "punct",
+      "chars": "[]",
+      "label": "তৃতীয় বন্ধনী",
+      "speak": "তৃতীয় বন্ধনী"
+    },
+    {
+      "key": "ellipsis",
+      "group": "punct",
+      "chars": "…",
+      "label": "ত্রিবিন্দু",
+      "speak": "ত্রিবিন্দু"
+    },
+    {
+      "key": "slash",
+      "group": "punct",
+      "chars": "/",
+      "label": "বিকল্প চিহ্ন",
+      "speak": "বিকল্প চিহ্ন"
+    }
+  ],
+  "conjuncts": [
+    {
+      "text": "ক্ক",
+      "example": "ছক্কা"
+    },
+    {
+      "text": "ক্ট",
+      "example": "অক্টোপাস"
+    },
+    {
+      "text": "ক্ত",
+      "example": "ডাক্তার"
+    },
+    {
+      "text": "ক্ষ",
+      "example": "শিক্ষক"
+    },
+    {
+      "text": "ক্স",
+      "example": "বাক্স"
+    },
+    {
+      "text": "গ্ধ",
+      "example": "দুগ্ধ"
+    },
+    {
+      "text": "ঙ্ক",
+      "example": "অঙ্ক"
+    },
+    {
+      "text": "ঙ্গ",
+      "example": "সঙ্গী"
+    },
+    {
+      "text": "চ্চ",
+      "example": "বাচ্চা"
+    },
+    {
+      "text": "চ্ছ",
+      "example": "ইচ্ছা"
+    },
+    {
+      "text": "জ্জ",
+      "example": "লজ্জা"
+    },
+    {
+      "text": "জ্ঞ",
+      "example": "বিজ্ঞান"
+    },
+    {
+      "text": "ঞ্চ",
+      "example": "মঞ্চ"
+    },
+    {
+      "text": "ঞ্জ",
+      "example": "ইঞ্জিন"
+    },
+    {
+      "text": "ট্ট",
+      "example": "ঠাট্টা"
+    },
+    {
+      "text": "ড্ড",
+      "example": "আড্ডা"
+    },
+    {
+      "text": "ণ্ট",
+      "example": "ঘণ্টা"
+    },
+    {
+      "text": "ণ্ঠ",
+      "example": "কণ্ঠ"
+    },
+    {
+      "text": "ণ্ড",
+      "example": "খণ্ড"
+    },
+    {
+      "text": "ত্ত",
+      "example": "উত্তর"
+    },
+    {
+      "text": "ত্থ",
+      "example": "উত্থান"
+    },
+    {
+      "text": "দ্দ",
+      "example": "উদ্দেশ্য"
+    },
+    {
+      "text": "দ্ধ",
+      "example": "বুদ্ধি"
+    },
+    {
+      "text": "দ্ভ",
+      "example": "অদ্ভুত"
+    },
+    {
+      "text": "ন্ট",
+      "example": "প্যান্ট"
+    },
+    {
+      "text": "ন্ড",
+      "example": "ঠান্ডা"
+    },
+    {
+      "text": "ন্ত",
+      "example": "শান্ত"
+    },
+    {
+      "text": "ন্থ",
+      "example": "পন্থা"
+    },
+    {
+      "text": "ন্দ",
+      "example": "সুন্দর"
+    },
+    {
+      "text": "ন্ধ",
+      "example": "গন্ধ"
+    },
+    {
+      "text": "ন্ন",
+      "example": "কান্না"
+    },
+    {
+      "text": "প্ট",
+      "example": "হেলিকপ্টার"
+    },
+    {
+      "text": "প্ত",
+      "example": "সপ্তাহ"
+    },
+    {
+      "text": "প্প",
+      "example": "চপ্পল"
+    },
+    {
+      "text": "প্স",
+      "example": "অপ্সরা"
+    },
+    {
+      "text": "ব্দ",
+      "example": "শব্দ"
+    },
+    {
+      "text": "ব্ধ",
+      "example": "স্তব্ধ"
+    },
+    {
+      "text": "ম্প",
+      "example": "কম্পিউটার"
+    },
+    {
+      "text": "ম্ব",
+      "example": "কম্বল"
+    },
+    {
+      "text": "ম্ভ",
+      "example": "আরম্ভ"
+    },
+    {
+      "text": "ম্ম",
+      "example": "সম্মান"
+    },
+    {
+      "text": "ল্ক",
+      "example": "উল্কা"
+    },
+    {
+      "text": "ল্ট",
+      "example": "বেল্ট"
+    },
+    {
+      "text": "ল্ড",
+      "example": "ফিল্ডার"
+    },
+    {
+      "text": "ল্প",
+      "example": "গল্প"
+    },
+    {
+      "text": "ল্ল",
+      "example": "পল্লী"
+    },
+    {
+      "text": "শ্চ",
+      "example": "পশ্চিম"
+    },
+    {
+      "text": "ষ্ক",
+      "example": "পরিষ্কার"
+    },
+    {
+      "text": "ষ্ট",
+      "example": "মিষ্টি"
+    },
+    {
+      "text": "ষ্ঠ",
+      "example": "ষষ্ঠ"
+    },
+    {
+      "text": "ষ্প",
+      "example": "পুষ্প"
+    },
+    {
+      "text": "স্ক",
+      "example": "স্কুল"
+    },
+    {
+      "text": "স্ট",
+      "example": "স্টেশন"
+    },
+    {
+      "text": "স্ত",
+      "example": "রাস্তা"
+    },
+    {
+      "text": "স্থ",
+      "example": "সুস্থ"
+    },
+    {
+      "text": "স্প",
+      "example": "স্পর্শ"
+    },
+    {
+      "text": "স্ফ",
+      "example": "স্ফটিক"
+    }
+  ]
+}

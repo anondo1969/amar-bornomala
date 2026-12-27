@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; frame-src https://www.youtube-nocookie.com; script-src 'self'; style-src 'self'; img-src 'self' blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types amar-sw">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script src="js/rotation-fix.js" defer></script>
+  <meta name="theme-color" content="#F7F3EA">
+  <meta name="description" content="আমার বর্ণমালা কেন আর কীভাবে: ছোটদের বাংলা বর্ণ, ছড়া আর সংখ্যা শেখার ব্যক্তিগত, অফলাইন অ্যাপ। বড় ঝকমকে ছবির কার্ড, শুনে শেখা, বানান আর খেলা, পরিবারের নিজের কণ্ঠে ও ছবিতে। Mahbub Ul Alam — Data Engineer (AI), SciLifeLab, Sweden · মাহবুব উল আলম আনন্দ।">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="আমার বর্ণমালা">
+  <meta property="og:title" content="আমার বর্ণমালা · My Bangla Alphabet">
+  <meta property="og:description" content="ছোটদের বাংলা বর্ণ, ছড়া আর সংখ্যা শেখার ব্যক্তিগত, অফলাইন অ্যাপ। A private, offline app for young children to learn the Bangla letters, rhymes, and numbers, in the family's own voice and images. Mahbub Ul Alam — Data Engineer (AI), SciLifeLab, Sweden · মাহবুব উল আলম আনন্দ।">
+  <meta property="og:url" content="https://mahbub.se/primer/">
+  <meta property="og:image" content="https://mahbub.se/primer/assets/img/og-card-nakshi.jpg">
+  <meta property="og:image:secure_url" content="https://mahbub.se/primer/assets/img/og-card-nakshi.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1800">
+  <meta property="og:image:height" content="945">
+  <meta property="og:image:alt" content="আমার বর্ণমালা (My Bangla Alphabet): নকশিকাঁথার পাড়ে ঘেরা চারটি রঙিন ছবির কার্ড (মা, চাঁদ, উৎসব, ২ · দুই), অ্যাপের নাম আর ঠিকানা mahbub.se/primer। Four colourful picture cards inside a nakshi kantha border, with the app's name and address. Mahbub Ul Alam — Data Engineer (AI), SciLifeLab, Sweden · মাহবুব উল আলম আনন্দ।">
+  <meta property="og:locale" content="bn_BD">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="আমার বর্ণমালা · My Bangla Alphabet">
+  <meta name="twitter:description" content="ছোটদের বাংলা বর্ণ, ছড়া আর সংখ্যা শেখার ব্যক্তিগত, অফলাইন অ্যাপ। A private, offline app for young children to learn the Bangla letters, rhymes, and numbers, in the family's own voice and images.Mahbub Ul Alam — Data Engineer (AI), SciLifeLab, Sweden · মাহবুব উল আলম আনন্দ।">
+  <meta name="twitter:image" content="https://mahbub.se/primer/assets/img/og-card-nakshi.jpg">
+  <meta name="twitter:image:alt" content="আমার বর্ণমালা (My Bangla Alphabet): নকশিকাঁথার পাড়ে ঘেরা চারটি রঙিন ছবির কার্ড (মা, চাঁদ, উৎসব, ২ · দুই), অ্যাপের নাম আর ঠিকানা mahbub.se/primer। Four colourful picture cards inside a nakshi kantha border, with the app's name and address. Mahbub Ul Alam — Data Engineer (AI), SciLifeLab, Sweden · মাহবুব উল আলম আনন্দ।">
+  <link rel="icon" href="assets/icons/favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/about.css">
+  <title>অ্যাপ সম্পর্কে: আমার বর্ণমালা</title>
+  <link rel="canonical" href="https://mahbub.se/primer/about">
+</head>
+<body class="about-page">
+  <!-- Every text on this page is in text/texts.json, section 'about' (the keys below). -->
+  <header class="gu-top">
+    <a class="back-link" href="app.html"><span aria-hidden="true">‹</span> <span data-text="about.back"></span></a>
+    <a class="about-link" href="settings.html" data-text="about.settings_link"></a>
+  </header>
+  <main class="about">
+    <!-- The app's card opens the slate: its name is a link, and the link's area is stretched over the whole
+         card (css/about.css), so a tap anywhere on it opens the app, as on the welcome page. -->
+    <section class="about-hero hero-card">
+      <img id="about-image" src="assets/img/logo.webp" alt="">
+      <div>
+        <p class="kicker" data-text="about.kicker"></p>
+        <h1><a id="about-title" class="hero-link" href="app.html" data-text="about.app_name"></a></h1>
+        <p class="lead" data-text="about.lead"></p>
+      </div>
+    </section>
+
+<!-- App showcase banner: natural 1800 x 945 aspect ratio at every screen width. A tap opens the slate. -->
+<figure class="primer-promo">
+  <a href="app.html">
+    <img
+      src="assets/img/amar-bornomala-banner.webp"
+      alt="আমার বর্ণমালা — বাংলা বর্ণ, ছড়া ও সংখ্যা শেখার অ্যাপের চারটি রঙিন ছবির কার্ড"
+      width="1800"
+      loading="lazy"
+      decoding="async"
+    >
+  </a>
+</figure>
+
+
+<div class="video-box" data-video="WV4XYiqXjTU">
+  <button type="button" class="video-facade" data-action="play-video">
+    <img class="video-art" src="assets/rhymes/r07/r07-03.webp" alt="">
+    <span class="video-text">
+      <span class="video-play" data-icon="play" data-size="30" aria-hidden="true"></span>
+      <span class="video-title" data-text="first-launch.video_title"></span>
+      <span class="video-note" data-text="first-launch.video_note"></span>
+    </span>
+  </button>
+</div>
+
+    <section class="about-block">
+      <h2 data-text="about.how_title"></h2>
+      <ol class="steps">
+        <li><img src="assets/guide/custom-title.svg" alt=""><div><strong data-text="about.step_name_title"></strong><span data-text="about.step_name_text"></span></div></li>
+        <li><img src="assets/guide/custom-card.svg" alt=""><div><strong data-text="about.step_cards_title"></strong><span data-text="about.step_cards_text"></span></div></li>
+        <li><img src="assets/guide/rhymes.svg" alt=""><div><strong data-text="about.step_rhymes_title"></strong><span data-text="about.step_rhymes_text"></span></div></li>
+        <li><img src="assets/guide/record-browser.svg" alt=""><div><strong data-text="about.step_voice_title"></strong><span data-text="about.step_voice_text"></span></div></li>
+        <li><img src="assets/guide/restore-bundle.svg" alt=""><div><strong data-text="about.step_backup_title"></strong><span data-text="about.step_backup_text"></span></div></li>
+      </ol>
+    </section>
+
+    <section class="about-block">
+      <h2 data-text="about.different_title"></h2>
+      <ul class="facts">
+        <li data-text="about.fact_cards"></li>
+        <li data-text="about.fact_record"></li>
+        <li data-text="about.fact_rhyme"></li>
+        <li data-text="about.fact_games"></li>
+        <li data-text="about.fact_spelling"></li>
+        <li data-text="about.fact_private"></li>
+        <li data-text="about.fact_offline"></li>
+        <li data-text="about.fact_settings"></li>
+      </ul>
+    </section>
+
+    <section class="about-block">
+      <h2 data-text="about.why_title"></h2>
+      <p data-text="about.why_text_1"></p>
+      <p data-text="about.why_text_2"></p>
+      <p data-text="about.why_text_3"></p>
+      <p data-text="about.why_text_4"></p>
+      <p data-text="about.why_text_5"></p>
+      <p data-text="about.why_text_6"></p>
+      <p data-text="about.why_text_7"></p>
+      <p data-text="about.why_text_8"></p>
+      <p data-text="about.why_text_9"></p>
+
+
+        <div class="about-signature">
+  <p>আনন্দ<br>স্টকহোম, সুইডেন<br>১ অক্টোবর,  ২০২৬</p>
+</div>
+
+    </section>
+
+    
+
+    
+
+    <section class="about-block author">
+      <h2 data-text="about.author_title"></h2>
+      <p data-text="about.author_text"></p>
+    </section>
+
+    <section class="about-block contact">
+      <h2 data-text="about.contact_title"></h2>
+      <p><span data-text="about.contact_email"></span> <a href="mailto:mahbub.ul.alam.anondo@gmail.com">mahbub.ul.alam.anondo@gmail.com</a></p>
+      <div class="btn-row">
+        <a class="btn" href="https://www.linkedin.com/in/anondo" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn" href="https://github.com/anondo1969" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn" href="https://scholar.google.com/citations?hl=en&user=lIfPGYcAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+      </div>
+    </section>
+
+    
+    <section class="welcome-end">
+      <div class="btn-row stack-narrow">
+        <a class="btn btn-primary btn-big" href="app.html"><span data-icon="arrowRight" aria-hidden="true"></span><span data-text="about.last_app_link"></span></a>
+        <a class="btn btn-big" href="app.html#menu"><span data-icon="cards" aria-hidden="true"></span><span data-text="about.last_menu_link"></span></a>
+        <a class="btn btn-big" href="settings.html"><span data-icon="gear" aria-hidden="true"></span><span data-text="card-and-menu.boroder_setings"></span></a>
+      </div>
+    </section>
+
+    <!-- every card as a plain list, for search engines and the curious (written by scripts/build_data.py) -->
+    <nav class="catalogue-links" aria-label="সব কার্ডের তালিকা" data-text-attr="aria-label:catalogue.lists_label">
+      <a href="bangla-alphabet-list/" data-text="catalogue.alphabet_link">বর্ণের তালিকা</a>
+      <a href="bangla-number-list/" data-text="catalogue.number_link">সংখ্যার তালিকা</a>
+      <a href="bangla-rhyme-list/" data-text="catalogue.rhyme_link">ছড়ার তালিকা</a>
+    </nav>
+  </main>
+  <script type="module" src="js/about.js"></script>
+</body>
+</html>

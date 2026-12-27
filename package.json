@@ -1,0 +1,25 @@
+{
+  "name": "amar-borno-mala",
+  "version": "8.12.1",
+  "private": true,
+  "description": "আমার বর্ণমালা: a private, offline Bangla alphabet, rhymes, and numbers web app for young children",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node --test tests/unit/*.test.mjs",
+    "test:e2e": "python3 tests/e2e/run.py",
+    "test:voice": "python3 tests/voice_pipeline.py",
+    "test:pictures": "python3 tests/pictures_check.py",
+    "test:rhymes": "python3 tests/rhymes_check.py",
+    "test:spelling": "python3 tests/spelling_check.py",
+    "test:subpath": "python3 tests/e2e/subpath.py",
+    "export": "python3 scripts/export_web.py",
+    "rhymes": "python3 scripts/rhymes.py",
+    "takes": "python3 scripts/tts_takes.py",
+    "og": "python3 scripts/make_og_card.py",
+    "batch": "python3 scripts/gemini_batch.py",
+    "test:crawl": "python3 tests/crawl_check.py",
+    "screenshots": "python3 tests/e2e/screens.py",
+    "check": "for f in js/*.js js/settings/*.js sw.js; do node --check \"$f\" || exit 1; done"
+  }
+}

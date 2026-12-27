@@ -1,0 +1,201 @@
+/* আমার বর্ণমালা: shared tokens and components.
+   Visual idea: a school slate (স্লেট) with chalk, and painted wooden letter
+   blocks, on a pale limewash wall. The slate is the only dark surface, so the
+   eye always lands on the letter. */
+
+/* Noto Serif Bengali: an installed copy first, then the files that
+   scripts/fetch_font.py puts in assets/fonts/ (WOFF2, or TTF when the
+   brotli module is missing), then the system's Bangla font. */
+@font-face {
+  font-family: "Noto Serif Bengali"; font-style: normal; font-weight: 400; font-display: swap;
+  src: local("Noto Serif Bengali"), local("Noto Serif Bengali Regular"), local("NotoSerifBengali-Regular"),
+       url("../assets/fonts/NotoSerifBengali-Regular.woff2") format("woff2"),
+       url("../assets/fonts/NotoSerifBengali-Regular.ttf") format("truetype");
+  unicode-range: U+0980-09FF, U+0964-0965, U+200C-200D, U+25CC;
+}
+@font-face {
+  font-family: "Noto Serif Bengali"; font-style: normal; font-weight: 700; font-display: swap;
+  src: local("Noto Serif Bengali Bold"), local("NotoSerifBengali-Bold"),
+       url("../assets/fonts/NotoSerifBengali-Bold.woff2") format("woff2"),
+       url("../assets/fonts/NotoSerifBengali-Bold.ttf") format("truetype");
+  unicode-range: U+0980-09FF, U+0964-0965, U+200C-200D, U+25CC;
+}
+
+:root {
+  --wall: #E3EDE8; --wall-2: #D3E3DB; --paper: #F7F3EA; --card: #FFFDF8;
+  --ink: #2A2622; --ink-2: #5E574C; --ink-3: #8A8275; --line: #E3DACA;
+  --slate: #27352F; --slate-2: #1E2924; --slate-hi: #35473E;
+  --chalk: #F3F0E6; --chalk-dim: rgba(243, 240, 230, .72); --chalk-y: #F4D06F; --chalk-g: #9FD3C7; --chalk-p: #F0A38F;
+  --wood-1: #A56F3E; --wood-2: #9C6737; --wood-3: #AE7A45; --wood-4: #A26C3B; --wood-dark: #6B4421;
+  --block-top: #F9EACB; --block-bot: #EED5A2; --block-edge: #C99E60;
+  --vowel: #C8442D; --r1: #B8325E; --r2: #A8650A; --r3: #3C8A3F; --r4: #1F7A8C; --r5: #3B5BA8; --r6: #7A4BA0; --r7: #7D5A3C; --num: #1F5F99;
+  --good: #2F7A4F; --good-bg: #E3F1E6; --bad: #B83A2A; --bad-bg: #FBE3DE; --gold: #E3A92B;
+  --font-bn: "Noto Serif Bengali", "Noto Sans Bengali", "Kohinoor Bangla", "Bangla Sangam MN", "Nirmala UI", "Vrinda", "Shonar Bangla", "FreeSerif", serif;
+  --font-emoji: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+  --ui-scale: 1; --card-scale: 1;
+  --letter-size: 104px; --word-size: 50px; --pic-w: 150px; --pic-h: 104px;
+  --brand-title-size: 30px; --brand-image-size: 58px;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0; min-height: 100dvh; color: var(--ink); background: var(--wall);
+  font-family: var(--font-bn); line-height: 1.5; -webkit-tap-highlight-color: transparent;
+}
+img, svg { display: block; max-width: 100%; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+a { color: var(--good); }
+body.overlay-open { overflow: hidden; }
+
+:focus-visible { outline: 3px solid #1F5F99; outline-offset: 3px; border-radius: 10px; }
+
+/* ---- glyphs ------------------------------------------------------------- */
+.glyph { font-family: var(--font-bn); line-height: 1; }
+.sign-glyph {
+  display: inline-block; width: 1em; height: 1em; vertical-align: -.1em;
+  background-color: currentColor;
+  -webkit-mask-position: center; mask-position: center;
+  -webkit-mask-size: contain; mask-size: contain;
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+}
+.sign-anusvar { -webkit-mask-image: url("../assets/img/signs/anusvar.svg"); mask-image: url("../assets/img/signs/anusvar.svg"); }
+.sign-bisorgo { -webkit-mask-image: url("../assets/img/signs/bisorgo.svg"); mask-image: url("../assets/img/signs/bisorgo.svg"); }
+.sign-chandrabindu { -webkit-mask-image: url("../assets/img/signs/chandrabindu.svg"); mask-image: url("../assets/img/signs/chandrabindu.svg"); }
+.emoji { font-family: var(--font-emoji); line-height: 1; font-style: normal; }
+
+/* ---- pictures ----------------------------------------------------------- */
+.pic { display: grid; place-items: center; flex: 0 0 auto; }
+.pic-sticker, .pic-photo {
+  width: var(--pic-w); height: var(--pic-h); border-radius: 18px; overflow: hidden;
+  background: linear-gradient(160deg, #FFF9EC, #F6EBD2); border: 4px solid #fff;
+  box-shadow: 0 5px 0 rgba(0, 0, 0, .22), 0 10px 22px -8px rgba(0, 0, 0, .45);
+}
+.pic-sticker .emoji { font-size: calc(var(--pic-h) * .66); filter: drop-shadow(0 3px 2px rgba(60, 40, 10, .18)); }
+.pic-sticker img { width: 92%; height: 92%; object-fit: contain; } /* any shape of picture, shown whole */
+.pic-photo img { width: 100%; height: 100%; object-fit: cover; }
+.pic-photo { transform: rotate(-2deg); }
+.pic-chalk { width: calc(var(--pic-w) * 1.35); height: var(--pic-h); color: var(--chalk); }
+.pic-chalk { display: flex; align-items: center; justify-content: center; }
+.pic-chalk svg { width: 100%; height: 100%; min-width: 0; min-height: 0; flex: 1 1 auto; }   /* tall drawings (৪০) fit too */
+.pic-none { width: var(--pic-w); height: var(--pic-h); border-radius: 18px; border: 3px dashed var(--chalk-dim); opacity: .5; }
+.pic-thumb.pic-sticker, .pic-thumb.pic-photo, .pic-thumb.pic-none { width: 56px; height: 44px; border-width: 2px; border-radius: 10px; box-shadow: 0 2px 0 rgba(0,0,0,.15); transform: none; }
+.pic-thumb.pic-sticker .emoji { font-size: 28px; }
+.pic-thumb.pic-chalk { width: 64px; height: 44px; color: var(--slate); }
+.pic-hint.pic-sticker, .pic-hint.pic-photo { width: 118px; height: 84px; }
+.pic-hint.pic-sticker .emoji { font-size: 52px; }
+.pic-hint.pic-chalk { width: 150px; height: 70px; }
+
+/* ---- slate ---------------------------------------------------------------- */
+.slate-frame {
+  padding: 12px; border-radius: 26px;
+  background: repeating-linear-gradient(96deg, var(--wood-1) 0 5px, var(--wood-2) 5px 9px, var(--wood-3) 9px 16px, var(--wood-4) 16px 21px);
+  box-shadow: 0 6px 0 var(--wood-dark), 0 16px 28px -10px rgba(60, 35, 10, .45), inset 0 1px 0 rgba(255, 255, 255, .28);
+}
+.slate-board {
+  position: relative; border-radius: 16px; color: var(--chalk); overflow: hidden;
+  background: url("../assets/img/chalk-noise.png") repeat, radial-gradient(120% 90% at 28% 16%, var(--slate-hi) 0%, var(--slate) 55%, var(--slate-2) 100%);
+  background-size: 180px, auto;
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, .35), inset 0 0 44px rgba(0, 0, 0, .45);
+}
+.chalk { text-shadow: 0 0 1px rgba(255, 255, 255, .45), 0 0 14px rgba(255, 255, 255, .07); }
+
+/* ---- wooden blocks ---------------------------------------------------------- */
+.key {
+  position: relative; display: grid; place-items: center; min-width: 0; min-height: calc(58px * var(--ui-scale));
+  padding: 0; border: 0; border-radius: 14px; color: var(--kc, var(--vowel));
+  font-family: var(--font-bn); font-size: calc(34px * var(--ui-scale)); line-height: 1;
+  background: linear-gradient(180deg, var(--block-top), var(--block-bot));
+  box-shadow: 0 5px 0 var(--block-edge), 0 9px 12px -4px rgba(90, 60, 25, .32), inset 0 1px 0 rgba(255, 255, 255, .85);
+  touch-action: manipulation; user-select: none; -webkit-user-select: none;
+  transition: transform .08s var(--ease), box-shadow .08s var(--ease), background .15s;
+}
+.key::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: repeating-linear-gradient(8deg, rgba(150, 100, 40, .05) 0 2px, transparent 2px 8px);
+}
+.key:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--block-edge), 0 4px 6px -3px rgba(90, 60, 25, .3); }
+@media (hover: hover) { .key:hover { background: linear-gradient(180deg, #FFF1D5, #F3DCAD); } }
+.key.selected {
+  background: linear-gradient(180deg, #FFF6DD, #F8E3B2);
+  box-shadow: 0 3px 0 var(--block-edge), 0 0 0 4px var(--chalk-y), 0 0 20px 4px rgba(244, 208, 111, .55);
+  transform: translateY(2px);
+}
+.key.pulse { animation: pulse .32s var(--ease); }
+.row-0 { --kc: var(--vowel); } .row-1 { --kc: var(--r1); } .row-2 { --kc: var(--r2); } .row-3 { --kc: var(--r3); }
+.row-4 { --kc: var(--r4); } .row-5 { --kc: var(--r5); } .row-6 { --kc: var(--r6); } .row-7 { --kc: var(--r7); }
+.key-num { --kc: var(--num); }
+.key .sign-glyph { width: .9em; height: .9em; }
+
+/* ---- buttons -------------------------------------------------------------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .45em;
+  min-height: 44px; padding: .5em 1em; border-radius: 12px; border: 1.5px solid #CFC5B2;
+  background: #fff; color: var(--ink); font-size: 1rem; line-height: 1.2; text-decoration: none;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, .06); touch-action: manipulation;
+}
+.btn:hover { border-color: #B7AB94; }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn-primary { background: var(--slate); border-color: var(--slate); color: var(--chalk); }
+.btn-primary:hover { background: #31443B; }
+.btn-danger { color: var(--bad); border-color: #E5B6AE; }
+.btn-small { min-height: 38px; padding: .35em .8em; font-size: .95rem; border-radius: 10px; }
+.btn-big { min-height: 56px; font-size: 1.15rem; padding: .6em 1.4em; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.kicker { margin: 0; font-size: .85rem; letter-spacing: .02em; color: var(--ink-3); }
+
+/* ---- animation ------------------------------------------------------------ */
+@keyframes pulse { 0% { transform: scale(1); } 40% { transform: scale(1.08); } 100% { transform: scale(1); } }
+@keyframes pop { 0% { transform: scale(1); } 45% { transform: scale(1.12); } 100% { transform: scale(1); } }
+@keyframes wobble { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(-7px); } 40% { transform: translateX(6px); } 60% { transform: translateX(-4px); } 80% { transform: translateX(3px); } }
+@keyframes glow { 0%, 100% { box-shadow: 0 5px 0 var(--block-edge), 0 0 0 4px var(--chalk-y); } 50% { box-shadow: 0 5px 0 var(--block-edge), 0 0 0 8px rgba(244, 208, 111, .6), 0 0 26px 6px rgba(244, 208, 111, .7); } }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+/* ---- number drawings (ten-frames, rods of ten) ------------------------------------ */
+.amount-svg { width: 100%; height: 100%; overflow: visible; }
+.amount-svg .chalk-stroke { fill: none; stroke: currentColor; stroke-width: 3.2; stroke-linejoin: round; }
+.amount-svg .chalk-tint { fill: color-mix(in srgb, currentColor 18%, transparent); }
+.amount-svg .chalk-thin { stroke: currentColor; stroke-width: 1.6; opacity: .7; }
+.amount-svg .chalk-fill { fill: currentColor; }
+.amount-svg .chalk-lines { filter: drop-shadow(0 0 1px rgba(255, 255, 255, .35)); }
+
+/* spelling signs drawn as SVG (no dotted circle); .sign-glyph is the masked ং ঃ ঁ */
+.part-svg { display: inline-block; height: 1em; width: auto; overflow: visible; vertical-align: middle; }
+.hint-glyph { display: inline-flex; align-items: center; gap: 4px; }
+.hint-glyph .part-svg { height: 1.6em; color: var(--accent, #b3261e); }
+.tab-glyph .part-svg { height: 1.15em; }
+
+/* Icons drawn from the HTML (data-icon, js/icons.js fillIcons) sit centred in their box. */
+[data-icon] { display: inline-grid; place-items: center; }
+
+/* ---- A video (index.html, about.html, settings.html): a poster in the app's own look, a slate board in
+   its wooden frame, until the visitor presses play; then YouTube's player fills the same 16:9 box (js/video.js). */
+.video-box { width: 100%; max-width: 760px; aspect-ratio: 16 / 9; margin: 4px auto 18px; border: 6px solid var(--wood-2); border-radius: 24px; overflow: hidden; background: var(--slate); box-shadow: 0 14px 30px -18px rgba(30, 41, 36, .6); }
+.video-box iframe { display: block; width: 100%; height: 100%; border: 0; }
+.video-facade { appearance: none; border: 0; margin: 0; font: inherit; cursor: pointer; width: 100%; height: 100%; display: grid; grid-template-columns: minmax(0, 36%) minmax(0, 1fr); align-items: center; gap: clamp(12px, 3.5vw, 30px); padding: clamp(12px, 4vw, 34px); text-align: left; color: var(--chalk); background: radial-gradient(130% 120% at 15% 10%, var(--slate-hi), var(--slate) 55%, var(--slate-2)); }
+.video-art { width: 100%; max-height: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 30%; box-shadow: 0 10px 22px -12px rgba(0, 0, 0, .65); }
+.video-text { display: grid; gap: clamp(6px, 1.6vw, 12px); justify-items: start; min-width: 0; }
+.video-play { width: clamp(44px, 10vw, 70px); height: clamp(44px, 10vw, 70px); border-radius: 50%; background: var(--chalk-y); color: var(--slate); box-shadow: 0 6px 16px -6px rgba(0, 0, 0, .55); transition: transform .2s var(--ease); }
+.video-facade:hover .video-play, .video-facade:focus-visible .video-play { transform: scale(1.08); }
+.video-facade:focus-visible { outline: 4px solid var(--chalk-y); outline-offset: -10px; }
+.video-title { font-size: clamp(1.05rem, 3.6vw, 1.6rem); font-weight: 700; line-height: 1.35; }
+.video-note { font-size: clamp(.8rem, 2.4vw, .95rem); line-height: 1.45; color: var(--chalk-dim); }
+/* ---- The slate at a glance (index.html, and settings → স্লেট): assets/guide/app-tour.svg, and up to 700 px the upright
+   app-tour-phone.svg (the page's <source>), whose notes are large enough to read on a phone. The whole picture is
+   a link to the slate. Its background is the pages' own paper, so it shows no edge of its own. */
+.app-tour { display: block; width: 100%; margin: 0 auto; border-radius: 22px; }
+.app-tour picture, .app-tour img { display: block; width: 100%; height: auto; }
+@media (max-width: 700px) { .app-tour { max-width: 520px; } }
+/* The last buttons of the welcome, about and settings pages, centred. */
+.welcome-end { display: grid; place-items: center; padding: 6px 0 10px; }
+.welcome-end .btn-row { justify-content: center; }
+/* The settings and about pages end with three: the slate, অ্যাপ মেনু and the other page. Where the three do not fit in
+   one row, one under another, each as wide as the others, so that none is left alone on a line. */
+@media (max-width: 640px) { .welcome-end .stack-narrow { flex-direction: column; align-items: stretch; width: min(100%, 340px); } }

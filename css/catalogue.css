@@ -1,0 +1,42 @@
+/* The list pages (bangla-alphabet-list, bangla-number-list, bangla-rhyme-list): a plain catalogue of the
+   app's cards, written by scripts/build_data.py (scripts/catalogue.py). Every card is its picture with the
+   card's text below it. Fonts, colours and buttons come from base.css; the app's card at the top and the
+   bottom comes from about.css, so it looks as it does on the about page. */
+body.catalogue { background: var(--paper); }
+.cat-top, .cat-main, .cat-foot { box-sizing: border-box; max-width: 1120px; margin: 0 auto; padding-left: 16px; padding-right: 16px; }
+
+/* the top and the foot: the app's card, its two buttons and the links to the three lists, all centred */
+.cat-top, .cat-foot { display: grid; gap: 22px; }
+.cat-top { padding-top: 22px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.cat-top .about-hero, .cat-foot .about-hero { box-sizing: border-box; width: 100%; max-width: 824px; margin: 0 auto; }
+.cat-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 16px; font-size: .95rem; }
+.cat-nav a { color: var(--ink-2); }
+.cat-nav a[aria-current="page"] { color: var(--ink); font-weight: 700; text-decoration: none; }
+
+.cat-main h1 { margin: 24px 0 8px; font-size: clamp(1.5rem, 4.5vw, 2.1rem); line-height: 1.3; }
+.cat-h1-en { display: block; margin-top: 2px; font: 500 1rem/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink-3); }
+.cat-intro { max-width: 72ch; margin: 4px 0; color: var(--ink-2); }
+.cat-intro[lang="en"] { font: .95rem/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.cat-main h2 { margin: 36px 0 4px; padding-bottom: 6px; border-bottom: 2px solid var(--line); font-size: 1.5rem; line-height: 1.3; }
+/* the letters flow side by side, each with its cards in a row (a letter with many cards wraps) */
+.cat-part { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0 36px; }
+.cat-part > h2 { flex: 0 0 100%; }
+.cat-letter { max-width: 100%; }
+.cat-letter .cat-cards { display: flex; flex-wrap: wrap; }
+.cat-letter .cat-card { width: 150px; }
+.cat-letter h3 { display: flex; align-items: baseline; gap: 12px; margin: 24px 0 10px; font-weight: 700; }
+.cat-glyph { font-size: 2.2rem; line-height: 1.1; }
+.cat-name { font-size: 1rem; font-weight: 400; color: var(--ink-3); }
+.cat-author { margin: 2px 0 12px; color: var(--ink-3); }
+
+.cat-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px 14px; margin: 0; padding: 0; list-style: none; }
+.cat-verses { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
+.cat-card figure { margin: 0; }
+.cat-card img { width: 100%; height: auto; border-radius: 12px; background: #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, .14); }
+.cat-card figcaption, .cat-caption { margin: 6px 0 0; text-align: center; line-height: 1.45; }
+.cat-word { display: block; font-size: 1.2rem; }
+.cat-en { display: block; font: .85rem/1.35 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink-3); }
+.cat-verse-n { display: block; font-size: .85rem; color: var(--ink-3); }
+.cat-lines { display: block; }
+
+.cat-foot { margin-top: 44px; padding-top: 22px; padding-bottom: 40px; border-top: 1px solid var(--line); }

@@ -1,0 +1,17 @@
+/* The welcome page (index.html, the app's own address): the about page's look (about.css), plus the choices. */
+/* a returning visitor is being sent on to the app (js/returning.js): nothing of this page is drawn meanwhile */
+.forwarding body { visibility: hidden; }
+/* the two choices, each a block of its own (.about-block), with large words and large buttons */
+.welcome-choice { padding: 22px; }
+.welcome-choice h2 { display: flex; align-items: center; gap: 14px; margin: 0 0 12px; font-size: clamp(1.4rem, 4.6vw, 1.8rem); line-height: 1.35; }
+.welcome-choice p { margin: 0 0 18px; font-size: 1.15rem; color: var(--ink-2); }
+.welcome-choice .btn-row { gap: 12px; }
+@media (max-width: 480px) { .welcome-choice .btn-big { width: 100%; } }   /* on a phone, each button across the block */
+.welcome-default { position: relative; background: #FBF4E6; border-color: #EEDDBB; }
+/* the whole first choice is clickable: its button's area is stretched over the block (still one button for keyboards and screen readers) */
+.welcome-default [data-action="start"]::after { content: ""; position: absolute; inset: 0; border-radius: 20px; }
+.welcome-default:hover { border-color: #DCC48E; }
+.welcome-own { background: #F4F7F2; border-color: #DCE7DD; }
+.welcome-icon { flex: 0 0 auto; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 16px; background: var(--slate); color: var(--chalk-y); }
+.welcome-choice .welcome-status { min-height: 1.5em; margin: 12px 0 0; font-size: 1rem; color: var(--bad); }
+.welcome-choice .welcome-status:empty { min-height: 0; margin: 0; }

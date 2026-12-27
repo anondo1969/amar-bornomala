@@ -1,0 +1,216 @@
+{
+  "prompts": {
+    "listen-touch": "মন দিয়ে শোনো, তারপর ঠিকটা বেছে নাও!",
+    "spell": "ছবিটা দেখো, তারপর ঠিক শব্দটা বেছে নাও!",
+    "well-done": "দারুণ! খুব ভালো হয়েছে!",
+    "try-again": "প্রায় হয়ে গেছে! আরেকবার চেষ্টা করো তো!",
+    "again": "আরেকবার শোনো!"
+  },
+  "praise": [
+    {
+      "id": "praise-1",
+      "text": "দারুণ হয়েছে! কী বুদ্ধি তোমার!",
+      "audio": "assets/audio/ui/praise-1.m4a"
+    },
+    {
+      "id": "praise-2",
+      "text": "চমৎকার! তুমি সবগুলো পেরেছো!",
+      "audio": "assets/audio/ui/praise-2.m4a"
+    },
+    {
+      "id": "praise-3",
+      "text": "অসাধারণ! একদম ঠিক!",
+      "audio": "assets/audio/ui/praise-3.m4a"
+    },
+    {
+      "id": "praise-4",
+      "text": "খুবই ভালো হয়েছে! উম্মাহ!",
+      "audio": "assets/audio/ui/praise-4.m4a"
+    },
+    {
+      "id": "praise-5",
+      "text": "সাবাশ! তুমি অনেক মন দিয়ে খেলেছো!",
+      "audio": "assets/audio/ui/praise-5.m4a"
+    },
+    {
+      "id": "praise-6",
+      "text": "সব ঠিক হয়েছে! দুর্দান্ত!",
+      "audio": "assets/audio/ui/praise-6.m4a"
+    },
+    {
+      "id": "praise-7",
+      "text": "বাহ! খুব সুন্দর খেলেছো! ",
+      "audio": "assets/audio/ui/praise-7.m4a"
+    },
+    {
+      "id": "praise-8",
+      "text": "কী মজা করে করে খেললে! হাত তালিইই!",
+      "audio": "assets/audio/ui/praise-8.m4a"
+    },
+    {
+      "id": "praise-9",
+      "text": "আমার বাবুটা সব পারে! ইয়েয়েয়ে!",
+      "audio": "assets/audio/ui/praise-9.m4a"
+    },
+    {
+      "id": "praise-10",
+      "text": "ওয়াও! পুরো খেলা শেষ! হুররে!",
+      "audio": "assets/audio/ui/praise-10.m4a"
+    }
+  ],
+  "right": [
+    {
+      "id": "right-1",
+      "text": "সাবাশ!",
+      "audio": "assets/audio/ui/right-1.m4a"
+    },
+    {
+      "id": "right-2",
+      "text": "দারুণ!",
+      "audio": "assets/audio/ui/right-2.m4a"
+    },
+    {
+      "id": "right-3",
+      "text": "বাহ!",
+      "audio": "assets/audio/ui/right-3.m4a"
+    },
+    {
+      "id": "right-4",
+      "text": "চমৎকার!",
+      "audio": "assets/audio/ui/right-4.m4a"
+    },
+    {
+      "id": "right-5",
+      "text": "ওয়াও!",
+      "audio": "assets/audio/ui/right-5.m4a"
+    },
+    {
+      "id": "right-6",
+      "text": "খুব ভালো!",
+      "audio": "assets/audio/ui/right-6.m4a"
+    },
+    {
+      "id": "right-7",
+      "text": "অসাধারণ!",
+      "audio": "assets/audio/ui/right-7.m4a"
+    },
+    {
+      "id": "right-8",
+      "text": "ইয়েয়েয়ে!",
+      "audio": "assets/audio/ui/right-8.m4a"
+    },
+    {
+      "id": "right-9",
+      "text": "দুর্দান্ত!",
+      "audio": "assets/audio/ui/right-9.m4a"
+    },
+    {
+      "id": "right-10",
+      "text": "খুব সুন্দর!",
+      "audio": "assets/audio/ui/right-10.m4a"
+    },
+    {
+      "id": "right-11",
+      "text": "হাত তালিইই!",
+      "audio": "assets/audio/ui/right-11.m4a"
+    },
+    {
+      "id": "right-12",
+      "text": "উম্মাহ!",
+      "audio": "assets/audio/ui/right-12.m4a"
+    },
+    {
+      "id": "right-13",
+      "text": "সব পারো!",
+      "audio": "assets/audio/ui/right-13.m4a"
+    },
+    {
+      "id": "right-14",
+      "text": "একদম ঠিক!",
+      "audio": "assets/audio/ui/right-14.m4a"
+    },
+    {
+      "id": "right-15",
+      "text": "হুররে!",
+      "audio": "assets/audio/ui/right-15.m4a"
+    }
+  ],
+  "wrong": [
+    {
+      "id": "wrong-1",
+      "text": "আরেকবার চেষ্টা করো তো!",
+      "audio": "assets/audio/ui/wrong-1.m4a"
+    },
+    {
+      "id": "wrong-2",
+      "text": "কাছেই আছে! আরেকটু খোঁজো!",
+      "audio": "assets/audio/ui/wrong-2.m4a"
+    },
+    {
+      "id": "wrong-3",
+      "text": "প্রায় হয়ে গেছে, আবার দেখো!",
+      "audio": "assets/audio/ui/wrong-3.m4a"
+    },
+    {
+      "id": "wrong-4",
+      "text": "আর একটু ভেবে দেখো তো!",
+      "audio": "assets/audio/ui/wrong-4.m4a"
+    },
+    {
+      "id": "wrong-5",
+      "text": "অল্পের জন্য হলো না! আবার!",
+      "audio": "assets/audio/ui/wrong-5.m4a"
+    },
+    {
+      "id": "wrong-6",
+      "text": "আশেপাশেই আছে! অল্প দূরে!",
+      "audio": "assets/audio/ui/wrong-6.m4a"
+    },
+    {
+      "id": "wrong-7",
+      "text": "তুমি সব পারো! আরেকবার!",
+      "audio": "assets/audio/ui/wrong-7.m4a"
+    },
+    {
+      "id": "wrong-8",
+      "text": "প্রায় হয়েছে! আর একটু!",
+      "audio": "assets/audio/ui/wrong-8.m4a"
+    },
+    {
+      "id": "wrong-9",
+      "text": "আস্তে ধীরে, আরেকটাবার!",
+      "audio": "assets/audio/ui/wrong-9.m4a"
+    },
+    {
+      "id": "wrong-10",
+      "text": "আর একটু! আমি জানি তুমি পারবে!",
+      "audio": "assets/audio/ui/wrong-10.m4a"
+    },
+    {
+      "id": "wrong-11",
+      "text": "পরেরবারই হবে! চলো তো দেখি!",
+      "audio": "assets/audio/ui/wrong-11.m4a"
+    },
+    {
+      "id": "wrong-12",
+      "text": "আবার! তুমি পারবে সোনা!",
+      "audio": "assets/audio/ui/wrong-12.m4a"
+    },
+    {
+      "id": "wrong-13",
+      "text": "চলো তো আরেকবার দেখি!",
+      "audio": "assets/audio/ui/wrong-13.m4a"
+    },
+    {
+      "id": "wrong-14",
+      "text": "ধীরে ধীরে, আবার দেখো!",
+      "audio": "assets/audio/ui/wrong-14.m4a"
+    },
+    {
+      "id": "wrong-15",
+      "text": "এই আরেকবার! আমার বাবুটা পারবেই!",
+      "audio": "assets/audio/ui/wrong-15.m4a"
+    }
+  ],
+  "about": "Game words. 'praise' (10): one is said when a game ends. 'right' (15): one is said after each right answer, 'wrong' (15): after each wrong one, chosen at random. The texts are placeholders: change them here, or per family in Settings → কণ্ঠ. Their stock clips are assets/audio/ui/<id>.m4a."
+}
