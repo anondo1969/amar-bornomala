@@ -128,6 +128,39 @@
       <p data-text="about.author_text"></p>
     </section>
 
+    <!-- The paper behind the app, in a fold that opens with a tap (the same fold as on the welcome page).
+         Closed, its heading names the paper (.paper-title); open, only the Bangla words stay, since the
+         picture shows the title. Inside, all in English: the paper at a glance (upright up to 700 px,
+         wide above; a tap opens the paper), its suggested citation in SSRN's form, and BibTeX. These words
+         are here in the page, not in text/texts.json. The SSRN number, DOI and date are placeholders
+         until the paper is posted. -->
+    <details class="about-block about-fold paper-fold" id="paper">
+      <summary><h2>ইংরেজিতে আরো কিছু জ্ঞানভারী কথা<span class="paper-title">, <span lang="en">Amar Bornomala (<span lang="bn">আমার বর্ণমালা</span>), My Bangla Alphabet: a family-voiced primer built with AI to explore the distance between standard and everyday Bangla in Bangladesh</span></span></h2></summary>
+      <div class="paper-parts" lang="en">
+        <a class="paper-overview" href="https://mahbub.se/primer-paper.pdf" target="_blank" rel="noopener noreferrer">
+          <picture>
+            <source media="(max-width: 700px)" srcset="assets/paper/paper-overview-phone.svg" width="708" height="4235">
+            <img src="assets/paper/paper-overview.svg" width="1872" height="1682" loading="lazy" decoding="async" alt="The paper at a glance: one standard, taught as a correction rather than an addition, can teach a child that the Bangla of home is wrong. Opens the paper.">
+          </picture>
+        </a>
+        <section>
+          <h3>Suggested citation</h3>
+          <p class="paper-ref">Alam, Mahbub Ul, Amar Bornomala (<span lang="bn">আমার বর্ণমালা</span>), My Bangla Alphabet: a family-voiced primer built with AI to explore the distance between standard and everyday Bangla in Bangladesh (Month DD, 2026). Available at SSRN: <a href="https://ssrn.com/abstract=0000000" target="_blank" rel="noopener noreferrer">https://ssrn.com/abstract=0000000</a> or <a href="http://dx.doi.org/10.2139/ssrn.0000000" target="_blank" rel="noopener noreferrer">http://dx.doi.org/10.2139/ssrn.0000000</a></p>
+        </section>
+        <section>
+          <h3>BibTeX</h3>
+          <pre class="paper-bibtex"><code>@misc{alam2026bornomala,
+  author = {Alam, Mahbub Ul},
+  title = {{Amar Bornomala (আমার বর্ণমালা), My Bangla Alphabet: a family-voiced primer built with AI to explore the distance between standard and everyday Bangla in Bangladesh}},
+  howpublished = {SSRN preprint},
+  year = {2026},
+  doi = {10.2139/ssrn.0000000},
+  url = {https://ssrn.com/abstract=0000000}
+}</code></pre>
+        </section>
+      </div>
+    </details>
+
     <section class="about-block contact">
       <h2 data-text="about.contact_title"></h2>
       <p><span data-text="about.contact_email"></span> <a href="mailto:mahbub.ul.alam.anondo@gmail.com">mahbub.ul.alam.anondo@gmail.com</a></p>

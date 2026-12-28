@@ -7,7 +7,7 @@
 const RELEASE = 'amar-borno-mala-8.12.1';
 // Written by scripts/build_data.py: it changes whenever data, pictures or audio change,
 // so installed copies fetch the new files.
-const CONTENT = 'd8a484494b';
+const CONTENT = '30a7b495f9';
 const VERSION = `${RELEASE}-${CONTENT}`;
 
 const SHELL = [

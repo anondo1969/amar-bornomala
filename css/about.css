@@ -46,6 +46,28 @@
 .about-fold[open] > summary::after { transform: rotate(-135deg); }
 .about-fold > summary h2 { margin: 0; }
 .about-fold[open] > summary { margin-bottom: 12px; }
+/* The paper fold (welcome and about pages, after আমার সম্পর্কে): the same fold. Closed, the heading names
+   the paper (.paper-title); open, only its Bangla words stay, since the picture shows the title. Inside,
+   all in English: the paper at a glance (assets/paper/, upright up to 700 px and wide above; a tap opens
+   the paper), the suggested citation in SSRN's form, and BibTeX. */
+.paper-fold .paper-title { overflow-wrap: anywhere; }
+.paper-fold[open] .paper-title { display: none; }
+.paper-parts { display: grid; gap: 24px; }
+.paper-parts h3 { margin: 0 0 10px; font-size: 1.1rem; }
+.paper-overview { display: block; max-width: 760px; margin: 0 auto; border-radius: 18px; transition: box-shadow .2s var(--ease); }
+.paper-overview img { display: block; width: 100%; height: auto; }
+.paper-overview:hover { box-shadow: 0 0 0 2px #B9D0C4; }
+.paper-overview:focus-visible { outline: 3px solid #1F5F99; outline-offset: 3px; }
+@media (max-width: 700px) { .paper-overview { max-width: 520px; } }
+@media (max-width: 480px) { .paper-overview { margin-inline: -12px; } }   /* on a phone, a little wider than the text, so its words are larger */
+.paper-ref { margin: 0; line-height: 1.6; overflow-wrap: anywhere; }
+.paper-ref a { color: var(--num); }
+.paper-bibtex {
+  margin: 0; padding: 12px 14px; border-radius: 12px; background: var(--paper); border: 1px solid var(--line);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", "Noto Serif Bengali", monospace;
+  font-size: .85rem; line-height: 1.55; white-space: pre-wrap; overflow-wrap: break-word;
+}
+@media (max-width: 480px) { .paper-bibtex { padding: 10px 12px; font-size: .8rem; } }
 /* ------------------------------------------------------------------------
    Promotional poster on both index.html and about.html.
    The image is 1800x945 (40:21). CSS displays it without stretching,
