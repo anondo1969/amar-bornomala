@@ -1,6 +1,6 @@
 {
   "name": "amar-borno-mala",
-  "version": "8.12.1",
+  "version": "8.12.2",
   "private": true,
   "description": "আমার বর্ণমালা: a private, offline Bangla alphabet, rhymes, and numbers web app for young children",
   "type": "module",

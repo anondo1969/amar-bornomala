@@ -4,10 +4,10 @@
 // online), everything else cache-first. Only same-origin GET requests are
 // handled; nothing personal passes through here (it lives in IndexedDB).
 
-const RELEASE = 'amar-borno-mala-8.12.1';
+const RELEASE = 'amar-borno-mala-8.12.2';
 // Written by scripts/build_data.py: it changes whenever data, pictures or audio change,
 // so installed copies fetch the new files.
-const CONTENT = '30a7b495f9';
+const CONTENT = '591aaf2db0';
 const VERSION = `${RELEASE}-${CONTENT}`;
 
 const SHELL = [
@@ -30,6 +30,7 @@ const SHELL = [
   'assets/guide/private-backup.svg', 'assets/guide/rhymes.svg', 'assets/guide/slate.svg', 'assets/guide/games.svg',
   'assets/guide/app-tour.svg', 'assets/guide/app-tour-phone.svg',
   'assets/audio/ui/listen-touch.m4a', 'assets/audio/ui/spell.m4a', 'assets/audio/ui/well-done.m4a',
+  'assets/paper/paper-overview-phone.svg',  'assets/paper/paper-overview.svg',
   'assets/audio/ui/try-again.m4a', 'assets/audio/ui/again.m4a',
   ...['aa', 'i', 'ii', 'u', 'uu', 'ri', 'e', 'oi', 'o', 'ou', 'hasanta'].map((k) => `assets/audio/signs/${k}.m4a`),
 ];

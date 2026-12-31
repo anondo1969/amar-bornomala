@@ -1,5 +1,9 @@
 # Changelog
 
+## 8.12.2 (2026-12-31)
+
+Added research paper info.
+
 ## 8.12.1 (2026-12-14)
 
 The app's menu is one tap away from settings and the about page, and is named the same everywhere.
