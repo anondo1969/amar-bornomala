@@ -139,6 +139,28 @@ Made by Mahbub Ul Alam (আনন্দ), Stockholm, for his own child first. Mo
 
 ![The og card](assets/paper/paper-overview.svg)
 
+### Citation:
+
+Please acknowledge the following work in papers or derivative software:
+
+Mahbub Ul Alam (2026). Amar Bornomala (My Bangla Alphabet): a family-voiced primer built with AI to explore the distance between standard and everyday Bangla in Bangladesh. [Preprint]. arXiv. [https://doi.org/10.48550/arXiv.2609.13155](https://doi.org/10.48550/arXiv.2609.13155)
+
+```bibtex
+@misc{alam2026primer,
+  title         = {{Amar Bornomala (My Bangla Alphabet): a family-voiced primer built with AI to explore the distance between standard and everyday Bangla in Bangladesh}},
+  author        = {Alam, Mahbub Ul},
+  year          = {2026},
+  month         = dec,
+  howpublished  = {arXiv preprint arXiv:2612.48362},
+  eprint        = {2612.48362},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.HC},
+  doi           = {10.48550/arXiv.2612.48362},
+  url           = {https://arxiv.org/abs/2612.48362},
+  note          = {\url{https://doi.org/10.48550/arXiv.2612.48362}}
+}
+```
+
 ## License
 
 MIT. Bundled third-party material: glyph outlines of ং ঃ ঁ and অ from GNU FreeSerif (GPL with the font exception, used as images).
