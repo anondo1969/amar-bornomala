@@ -5,7 +5,7 @@
 
 A private, offline web app that teaches young children the Bangla alphabet, rhymes, and the numbers ১ to ১০০, in their own family's words, pictures and voices.
 
-**Use it:** [mahbub.se/primer](https://mahbub.se/primer/). Free, no account, nothing leaves the device. Version 8.12.1.
+**Use it:** [mahbub.se/primer](https://mahbub.se/primer/). Free, no account, nothing leaves the device. Version 8.12.2.
 
 | Phone, upright | Phone, sideways | Tablet, sideways |
 |:---:|:---:|:---:|
