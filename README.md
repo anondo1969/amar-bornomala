@@ -135,6 +135,10 @@ The browser tests need `pip install playwright pillow` and `playwright install c
 
 Made by Mahbub Ul Alam (আনন্দ), Stockholm, for his own child first. Most of the code was written with Claude (Anthropic), the ready-made pictures were made with ChatGPT (OpenAI) and the ready-made voices with Gemini (Google). The font is Noto Serif Bengali (SIL Open Font License 1.1, `assets/fonts/OFL.txt`).
 
+## Research Paper
+
+![The og card](assets/paper/paper-overview.svg)
+
 ## License
 
 MIT. Bundled third-party material: glyph outlines of ং ঃ ঁ and অ from GNU FreeSerif (GPL with the font exception, used as images).
