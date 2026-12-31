@@ -1,4 +1,4 @@
-# আমার বর্ণমালা · My Bangla Alphabet
+# আমার বর্ণমালা · Amar Bornomala · My Bangla Alphabet
 
 
 ![The og card](assets/img/og-card-nakshi.jpg)
