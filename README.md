@@ -113,7 +113,7 @@ The browser tests need `pip install playwright pillow` and `playwright install c
 
 1. Run `python3 scripts/build_data.py` and the tests.
 2. Raise `RELEASE` in `sw.js` (and `version` in `package.json`), so installed copies fetch the new files.
-3. Upload the folder to.deploy to.your own hosting.
+3. Upload the folder to deploy to your own hosting.
 
 ## Documentation
 
