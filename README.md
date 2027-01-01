@@ -143,7 +143,7 @@ Made by Mahbub Ul Alam (আনন্দ), Stockholm, for his own child first. Mo
 
 Please acknowledge the following work in papers or derivative software:
 
-Mahbub Ul Alam (2026). Amar Bornomala (My Bangla Alphabet): a family-voiced primer built with AI to explore the distance between standard and everyday Bangla in Bangladesh. [Preprint]. arXiv. [https://doi.org/10.48550/arXiv.2609.13155](https://doi.org/10.48550/arXiv.2609.13155)
+Mahbub Ul Alam (2026). Amar Bornomala (My Bangla Alphabet): a family-voiced primer built with AI to explore the distance between standard and everyday Bangla in Bangladesh. [Preprint]. arXiv. [https://doi.org/10.48550/arXiv.2612.48362](https://doi.org/10.48550/arXiv.2612.48362)
 
 ```bibtex
 @misc{alam2026primer,
