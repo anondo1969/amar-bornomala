@@ -3,7 +3,7 @@
 
 ![The og card](assets/img/og-card-nakshi.jpg)
 
-A private, offline web app that teaches young children the Bangla alphabet, rhymes, and the numbers ১ to ১০০, in their own family's words, pictures and voices.
+A private, offline web app that teaches young children the Bangla alphabet, rhymes, and the numbers ০ (0) to ১০০ (100), in their own family's words, pictures and voices.
 
 **Use it:** [mahbub.se/primer](https://mahbub.se/primer/). Free, no account, nothing leaves the device. Version 8.12.2.
 
